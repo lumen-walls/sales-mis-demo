@@ -1,0 +1,9 @@
+Example data only
+=================
+
+sales.csv and the Excel workbook are invented sample orders for a fictional
+company, Palash Consumer Goods. They are not from a real client, retailer or
+sales team. Dates cover 19 Oct 2026 to 4 Dec 2026 so the dashboard can show
+daily and weekly trends, including a mid-November lift that is also fictional.
+
+Do not treat these figures as market or company data.

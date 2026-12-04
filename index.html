@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Palash Consumer Goods — Example Sales MIS</title>
+  <meta name="description" content="Example sales MIS dashboard and downloadable Excel template using fictional sample orders.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="example-banner">
+    <strong>Example data only.</strong>
+    Orders and commentary below are fictional sample rows for Palash Consumer Goods. This is not a live client account.
+  </div>
+
+  <div class="wrap">
+    <header class="top">
+      <div>
+        <p class="kicker">Sales MIS · Sample report</p>
+        <h1>Palash Consumer Goods</h1>
+        <p class="sub">A reusable daily and week-end MIS: totals, product and category mix, location, team and channel breakdowns, plus a short written commentary. Download the Excel template or explore the same sample in the browser.</p>
+      </div>
+      <div class="controls">
+        <div class="field">
+          <label for="period">Period</label>
+          <select id="period">
+            <option value="all" selected>Full sample (19 Oct–4 Dec)</option>
+            <option value="30">Last 30 days</option>
+            <option value="14">Last 14 days</option>
+            <option value="7">Last 7 days</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="location">Location</label>
+          <select id="location"><option value="all">All locations</option></select>
+        </div>
+        <div class="field">
+          <label for="team">Team member</label>
+          <select id="team"><option value="all">All people</option></select>
+        </div>
+        <div class="field">
+          <label for="channel">Channel</label>
+          <select id="channel"><option value="all">All channels</option></select>
+        </div>
+        <a class="download" href="downloads/Palash-Sales-MIS-Example.xlsx" download>Download Excel template</a>
+      </div>
+    </header>
+
+    <p class="status" id="status">Loading example orders…</p>
+
+    <section class="cards cards-4" aria-label="Key sales figures">
+      <article class="card" id="kpi-revenue"></article>
+      <article class="card" id="kpi-orders"></article>
+      <article class="card" id="kpi-units"></article>
+      <article class="card" id="kpi-aov"></article>
+    </section>
+
+    <section class="grid-2">
+      <div class="panel">
+        <h2>Daily revenue</h2>
+        <p class="note">Day-by-day sales in the selected period, in Indian rupees. Example figures only.</p>
+        <div class="chart-wrap"><canvas id="daily-chart" aria-label="Daily revenue trend"></canvas></div>
+      </div>
+      <div class="panel">
+        <h2>Weekly revenue</h2>
+        <p class="note">Weeks start on Monday. The last week may be partial if the period ends mid-week.</p>
+        <div class="chart-wrap"><canvas id="weekly-chart" aria-label="Weekly revenue trend"></canvas></div>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <div class="panel">
+        <h2>Category and channel mix</h2>
+        <p class="note">Revenue share in the selected period. Click a row in the tables below to read the same slice.</p>
+        <div class="chart-wrap"><canvas id="mix-chart" aria-label="Category mix chart"></canvas></div>
+      </div>
+      <div class="panel">
+        <h2>Week-end commentary (full sample)</h2>
+        <p class="note">Written for the full 19 Oct–4 Dec example file. Replace this text in the Excel Insights sheet when you load real exports.</p>
+        <div class="insights" id="insights"></div>
+      </div>
+    </section>
+
+    <section class="panel" style="margin-bottom:16px">
+      <h2>Breakdowns</h2>
+      <p class="note">Revenue, orders, units and average order value. Click a column header to sort. Example data only.</p>
+      <div class="break-grid">
+        <div>
+          <h3>By product</h3>
+          <div class="table-wrap" id="tbl-product"></div>
+        </div>
+        <div>
+          <h3>By location</h3>
+          <div class="table-wrap" id="tbl-location"></div>
+        </div>
+        <div>
+          <h3>By team member</h3>
+          <div class="table-wrap" id="tbl-team"></div>
+        </div>
+        <div>
+          <h3>By channel</h3>
+          <div class="table-wrap" id="tbl-channel"></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site">
+      <p>
+        This page is a static demo of the same sample that ships in the
+        <a href="downloads/Palash-Sales-MIS-Example.xlsx">Excel workbook</a>
+        (template, populated report, daily/weekly sheets, breakdowns and commentary).
+        In a live build, you would paste a new CSV or Excel export into the Data table and the formulas would refresh.
+        A related operations example is at
+        <a href="https://lumen-walls.github.io/ops-kpi-dashboard/">ops-kpi-dashboard</a>.
+        Source files are in the <a href="https://github.com/lumen-walls/sales-mis-demo">public repository</a>.
+      </p>
+    </footer>
+  </div>
+</body>
+</html>

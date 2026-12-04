@@ -1,0 +1,950 @@
+Date,Order ID,Product,Category,Location,Team Member,Channel,Quantity,Unit Price,Revenue
+2026-10-19,SO-10001,Amber Electrolyte Tabs,Wellness,Bengaluru,Vikram Rao,General trade,2,262.12,524.24
+2026-10-19,SO-10002,Cedar Conditioner 250ml,Haircare,Mumbai,Meera Iyer,Modern trade,4,199.97,799.88
+2026-10-19,SO-10003,Nimbus Surface Spray,Home,Pune,Asha Kulkarni,General trade,7,159.05,1113.35
+2026-10-19,SO-10004,Cedar Shampoo 250ml,Haircare,Bengaluru,Vikram Rao,Modern trade,2,179.39,358.78
+2026-10-19,SO-10005,Palash Day Cream,Skincare,Bengaluru,Vikram Rao,General trade,2,353.06,706.12
+2026-10-19,SO-10006,Nimbus Hand Wash,Home,Bengaluru,Arjun Nair,General trade,5,121.74,608.7
+2026-10-19,SO-10007,Amber Electrolyte Tabs,Wellness,Mumbai,Meera Iyer,Modern trade,2,300.65,601.3
+2026-10-19,SO-10008,Amber Vitamin C Gummies,Wellness,Jaipur,Farhan Qureshi,E-commerce,2,450.67,901.34
+2026-10-19,SO-10009,Amber Electrolyte Tabs,Wellness,Bengaluru,Vikram Rao,E-commerce,5,272.4,1362.0
+2026-10-19,SO-10010,Amber Vitamin C Gummies,Wellness,Jaipur,Kavya Sharma,General trade,4,394.43,1577.72
+2026-10-19,SO-10011,Palash Day Cream,Skincare,Bengaluru,Arjun Nair,General trade,2,348.03,696.06
+2026-10-19,SO-10012,Palash Day Cream,Skincare,Jaipur,Kavya Sharma,Direct,1,397.53,397.53
+2026-10-19,SO-10013,Palash Face Wash,Skincare,Pune,Asha Kulkarni,Modern trade,4,248.92,995.68
+2026-10-19,SO-10014,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,General trade,6,130.04,780.24
+2026-10-19,SO-10015,Nimbus Hand Wash,Home,Mumbai,Meera Iyer,General trade,4,129.59,518.36
+2026-10-19,SO-10016,Palash Day Cream,Skincare,Bengaluru,Rohit Deshmukh,Modern trade,1,351.17,351.17
+2026-10-19,SO-10017,Cedar Shampoo 250ml,Haircare,Jaipur,Kavya Sharma,General trade,7,173.51,1214.57
+2026-10-19,SO-10018,Amber Electrolyte Tabs,Wellness,Bengaluru,Nisha Reddy,E-commerce,2,261.6,523.2
+2026-10-19,SO-10019,Cedar Conditioner 250ml,Haircare,Hyderabad,Nisha Reddy,E-commerce,4,199.14,796.56
+2026-10-19,SO-10020,Amber Vitamin C Gummies,Wellness,Pune,Rohit Deshmukh,E-commerce,1,411.55,411.55
+2026-10-19,SO-10021,Amber Electrolyte Tabs,Wellness,Mumbai,Farhan Qureshi,Modern trade,4,300.44,1201.76
+2026-10-19,SO-10022,Cedar Conditioner 250ml,Haircare,Pune,Asha Kulkarni,Direct,2,198.02,396.04
+2026-10-19,SO-10023,Nimbus Hand Wash,Home,Pune,Rohit Deshmukh,Modern trade,1,122.41,122.41
+2026-10-19,SO-10024,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,General trade,5,113.26,566.3
+2026-10-20,SO-10025,Amber Electrolyte Tabs,Wellness,Bengaluru,Vikram Rao,Modern trade,2,282.36,564.72
+2026-10-20,SO-10026,Palash Face Wash,Skincare,Bengaluru,Vikram Rao,E-commerce,1,231.34,231.34
+2026-10-20,SO-10027,Palash Face Wash,Skincare,Mumbai,Farhan Qureshi,E-commerce,5,247.6,1238.0
+2026-10-20,SO-10028,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,E-commerce,6,157.72,946.32
+2026-10-20,SO-10029,Palash Face Wash,Skincare,Mumbai,Rohit Deshmukh,Modern trade,3,231.28,693.84
+2026-10-20,SO-10030,Cedar Conditioner 250ml,Haircare,Hyderabad,Arjun Nair,E-commerce,3,200.16,600.48
+2026-10-20,SO-10031,Amber Electrolyte Tabs,Wellness,Pune,Rohit Deshmukh,General trade,1,296.6,296.6
+2026-10-20,SO-10032,Nimbus Hand Wash,Home,Jaipur,Kavya Sharma,Modern trade,5,123.65,618.25
+2026-10-20,SO-10033,Nimbus Surface Spray,Home,Jaipur,Kavya Sharma,Modern trade,5,159.8,799.0
+2026-10-20,SO-10034,Cedar Shampoo 250ml,Haircare,Bengaluru,Arjun Nair,General trade,2,188.78,377.56
+2026-10-20,SO-10035,Palash Face Wash,Skincare,Bengaluru,Arjun Nair,Direct,1,217.69,217.69
+2026-10-20,SO-10036,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,General trade,1,396.82,396.82
+2026-10-20,SO-10037,Cedar Shampoo 250ml,Haircare,Jaipur,Kavya Sharma,Modern trade,2,178.39,356.78
+2026-10-20,SO-10038,Nimbus Surface Spray,Home,Hyderabad,Nisha Reddy,E-commerce,3,158.04,474.12
+2026-10-20,SO-10039,Cedar Conditioner 250ml,Haircare,Mumbai,Farhan Qureshi,Direct,4,183.93,735.72
+2026-10-20,SO-10040,Cedar Shampoo 250ml,Haircare,Jaipur,Kavya Sharma,Modern trade,2,166.36,332.72
+2026-10-20,SO-10041,Amber Vitamin C Gummies,Wellness,Mumbai,Meera Iyer,General trade,2,413.71,827.42
+2026-10-20,SO-10042,Palash Day Cream,Skincare,Hyderabad,Nisha Reddy,E-commerce,1,395.55,395.55
+2026-10-20,SO-10043,Cedar Shampoo 250ml,Haircare,Pune,Rohit Deshmukh,Modern trade,3,180.62,541.86
+2026-10-20,SO-10044,Palash Day Cream,Skincare,Pune,Kavya Sharma,E-commerce,2,354.46,708.92
+2026-10-20,SO-10045,Nimbus Hand Wash,Home,Jaipur,Kavya Sharma,General trade,5,127.89,639.45
+2026-10-21,SO-10046,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,General trade,1,396.38,396.38
+2026-10-21,SO-10047,Nimbus Hand Wash,Home,Bengaluru,Vikram Rao,Direct,8,119.63,957.04
+2026-10-21,SO-10048,Nimbus Hand Wash,Home,Bengaluru,Vikram Rao,E-commerce,4,119.26,477.04
+2026-10-21,SO-10049,Cedar Conditioner 250ml,Haircare,Bengaluru,Arjun Nair,Direct,4,198.56,794.24
+2026-10-21,SO-10050,Nimbus Surface Spray,Home,Jaipur,Kavya Sharma,Modern trade,1,158.59,158.59
+2026-10-21,SO-10051,Palash Face Wash,Skincare,Pune,Asha Kulkarni,General trade,4,228.64,914.56
+2026-10-21,SO-10052,Cedar Shampoo 250ml,Haircare,Mumbai,Kavya Sharma,Modern trade,4,188.87,755.48
+2026-10-21,SO-10053,Nimbus Surface Spray,Home,Bengaluru,Arjun Nair,General trade,3,159.16,477.48
+2026-10-21,SO-10054,Nimbus Surface Spray,Home,Pune,Asha Kulkarni,E-commerce,4,140.22,560.88
+2026-10-21,SO-10055,Cedar Conditioner 250ml,Haircare,Mumbai,Rohit Deshmukh,General trade,5,175.45,877.25
+2026-10-21,SO-10056,Palash Face Wash,Skincare,Bengaluru,Vikram Rao,E-commerce,2,219.64,439.28
+2026-10-21,SO-10057,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,E-commerce,7,128.8,901.6
+2026-10-21,SO-10058,Amber Vitamin C Gummies,Wellness,Hyderabad,Nisha Reddy,Modern trade,3,447.23,1341.69
+2026-10-21,SO-10059,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,E-commerce,2,200.09,400.18
+2026-10-21,SO-10060,Cedar Shampoo 250ml,Haircare,Bengaluru,Arjun Nair,General trade,4,166.9,667.6
+2026-10-21,SO-10061,Nimbus Surface Spray,Home,Bengaluru,Kavya Sharma,General trade,3,139.62,418.86
+2026-10-21,SO-10062,Cedar Shampoo 250ml,Haircare,Bengaluru,Asha Kulkarni,E-commerce,2,178.55,357.1
+2026-10-21,SO-10063,Cedar Conditioner 250ml,Haircare,Bengaluru,Arjun Nair,General trade,1,181.51,181.51
+2026-10-21,SO-10064,Nimbus Surface Spray,Home,Pune,Asha Kulkarni,General trade,4,150.41,601.64
+2026-10-21,SO-10065,Nimbus Surface Spray,Home,Pune,Arjun Nair,E-commerce,6,139.25,835.5
+2026-10-21,SO-10066,Amber Electrolyte Tabs,Wellness,Jaipur,Nisha Reddy,Modern trade,5,300.37,1501.85
+2026-10-22,SO-10067,Nimbus Surface Spray,Home,Jaipur,Asha Kulkarni,General trade,7,157.95,1105.65
+2026-10-22,SO-10068,Cedar Shampoo 250ml,Haircare,Hyderabad,Nisha Reddy,General trade,8,164.92,1319.36
+2026-10-22,SO-10069,Amber Electrolyte Tabs,Wellness,Jaipur,Kavya Sharma,Modern trade,2,277.04,554.08
+2026-10-22,SO-10070,Palash Day Cream,Skincare,Mumbai,Meera Iyer,General trade,1,354.58,354.58
+2026-10-22,SO-10071,Amber Vitamin C Gummies,Wellness,Hyderabad,Farhan Qureshi,General trade,1,452.17,452.17
+2026-10-22,SO-10072,Nimbus Surface Spray,Home,Mumbai,Meera Iyer,Modern trade,6,158.98,953.88
+2026-10-22,SO-10073,Palash Day Cream,Skincare,Mumbai,Meera Iyer,Modern trade,2,400.69,801.38
+2026-10-22,SO-10074,Palash Face Wash,Skincare,Hyderabad,Nisha Reddy,General trade,2,249.94,499.88
+2026-10-22,SO-10075,Palash Day Cream,Skincare,Bengaluru,Vikram Rao,Direct,1,352.73,352.73
+2026-10-22,SO-10076,Cedar Shampoo 250ml,Haircare,Pune,Rohit Deshmukh,E-commerce,1,167.45,167.45
+2026-10-22,SO-10077,Palash Face Wash,Skincare,Bengaluru,Vikram Rao,Direct,7,251.2,1758.4
+2026-10-22,SO-10078,Amber Vitamin C Gummies,Wellness,Pune,Rohit Deshmukh,Direct,3,448.42,1345.26
+2026-10-22,SO-10079,Cedar Conditioner 250ml,Haircare,Mumbai,Meera Iyer,Modern trade,3,198.39,595.17
+2026-10-22,SO-10080,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,General trade,6,123.7,742.2
+2026-10-22,SO-10081,Palash Face Wash,Skincare,Pune,Asha Kulkarni,Modern trade,1,230.68,230.68
+2026-10-22,SO-10082,Amber Electrolyte Tabs,Wellness,Pune,Kavya Sharma,General trade,1,299.36,299.36
+2026-10-22,SO-10083,Nimbus Hand Wash,Home,Mumbai,Farhan Qureshi,General trade,6,129.88,779.28
+2026-10-22,SO-10084,Nimbus Hand Wash,Home,Mumbai,Farhan Qureshi,General trade,5,117.79,588.95
+2026-10-22,SO-10085,Palash Face Wash,Skincare,Hyderabad,Nisha Reddy,General trade,6,238.32,1429.92
+2026-10-22,SO-10086,Palash Day Cream,Skincare,Mumbai,Meera Iyer,General trade,3,376.7,1130.1
+2026-10-22,SO-10087,Amber Electrolyte Tabs,Wellness,Pune,Asha Kulkarni,General trade,1,296.27,296.27
+2026-10-23,SO-10088,Cedar Shampoo 250ml,Haircare,Bengaluru,Nisha Reddy,General trade,2,179.93,359.86
+2026-10-23,SO-10089,Amber Electrolyte Tabs,Wellness,Mumbai,Meera Iyer,Direct,5,275.9,1379.5
+2026-10-23,SO-10090,Cedar Shampoo 250ml,Haircare,Jaipur,Meera Iyer,Direct,1,180.7,180.7
+2026-10-23,SO-10091,Amber Vitamin C Gummies,Wellness,Jaipur,Kavya Sharma,General trade,3,451.04,1353.12
+2026-10-23,SO-10092,Amber Vitamin C Gummies,Wellness,Hyderabad,Farhan Qureshi,Modern trade,5,414.97,2074.85
+2026-10-23,SO-10093,Cedar Conditioner 250ml,Haircare,Mumbai,Farhan Qureshi,E-commerce,2,200.48,400.96
+2026-10-23,SO-10094,Nimbus Surface Spray,Home,Pune,Rohit Deshmukh,E-commerce,10,138.84,1388.4
+2026-10-23,SO-10095,Amber Vitamin C Gummies,Wellness,Jaipur,Kavya Sharma,Modern trade,2,398.64,797.28
+2026-10-23,SO-10096,Cedar Conditioner 250ml,Haircare,Hyderabad,Arjun Nair,Direct,3,175.63,526.89
+2026-10-23,SO-10097,Amber Electrolyte Tabs,Wellness,Pune,Asha Kulkarni,E-commerce,1,301.41,301.41
+2026-10-23,SO-10098,Palash Face Wash,Skincare,Mumbai,Farhan Qureshi,General trade,3,249.36,748.08
+2026-10-23,SO-10099,Cedar Shampoo 250ml,Haircare,Hyderabad,Nisha Reddy,Direct,2,189.18,378.36
+2026-10-23,SO-10100,Cedar Conditioner 250ml,Haircare,Jaipur,Kavya Sharma,General trade,3,184.0,552.0
+2026-10-23,SO-10101,Amber Vitamin C Gummies,Wellness,Jaipur,Kavya Sharma,Modern trade,9,448.8,4039.2
+2026-10-23,SO-10102,Nimbus Hand Wash,Home,Hyderabad,Asha Kulkarni,General trade,5,112.71,563.55
+2026-10-23,SO-10103,Amber Electrolyte Tabs,Wellness,Bengaluru,Arjun Nair,General trade,4,298.14,1192.56
+2026-10-23,SO-10104,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,Modern trade,3,273.25,819.75
+2026-10-23,SO-10105,Amber Vitamin C Gummies,Wellness,Pune,Rohit Deshmukh,Modern trade,1,451.4,451.4
+2026-10-23,SO-10106,Cedar Shampoo 250ml,Haircare,Mumbai,Farhan Qureshi,Modern trade,1,173.94,173.94
+2026-10-23,SO-10107,Palash Face Wash,Skincare,Bengaluru,Arjun Nair,Direct,5,236.42,1182.1
+2026-10-24,SO-10108,Cedar Shampoo 250ml,Haircare,Jaipur,Arjun Nair,General trade,5,189.1,945.5
+2026-10-24,SO-10109,Palash Face Wash,Skincare,Mumbai,Rohit Deshmukh,Modern trade,3,248.25,744.75
+2026-10-24,SO-10110,Palash Day Cream,Skincare,Bengaluru,Arjun Nair,E-commerce,3,401.85,1205.55
+2026-10-24,SO-10111,Palash Day Cream,Skincare,Bengaluru,Vikram Rao,General trade,2,368.66,737.32
+2026-10-24,SO-10112,Palash Face Wash,Skincare,Pune,Rohit Deshmukh,General trade,4,227.69,910.76
+2026-10-24,SO-10113,Cedar Shampoo 250ml,Haircare,Pune,Asha Kulkarni,E-commerce,2,190.32,380.64
+2026-10-24,SO-10114,Cedar Shampoo 250ml,Haircare,Mumbai,Meera Iyer,General trade,4,190.06,760.24
+2026-10-24,SO-10115,Amber Vitamin C Gummies,Wellness,Hyderabad,Nisha Reddy,E-commerce,4,445.8,1783.2
+2026-10-24,SO-10116,Palash Face Wash,Skincare,Jaipur,Nisha Reddy,E-commerce,1,235.52,235.52
+2026-10-24,SO-10117,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,Direct,1,447.01,447.01
+2026-10-24,SO-10118,Amber Electrolyte Tabs,Wellness,Jaipur,Kavya Sharma,General trade,1,301.0,301.0
+2026-10-24,SO-10119,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,General trade,6,187.82,1126.92
+2026-10-24,SO-10120,Palash Day Cream,Skincare,Pune,Asha Kulkarni,E-commerce,3,396.94,1190.82
+2026-10-24,SO-10121,Nimbus Hand Wash,Home,Pune,Asha Kulkarni,General trade,5,122.59,612.95
+2026-10-24,SO-10122,Nimbus Hand Wash,Home,Jaipur,Kavya Sharma,Direct,3,127.94,383.82
+2026-10-24,SO-10123,Nimbus Hand Wash,Home,Mumbai,Meera Iyer,General trade,4,113.91,455.64
+2026-10-24,SO-10124,Palash Face Wash,Skincare,Pune,Asha Kulkarni,E-commerce,3,236.06,708.18
+2026-10-24,SO-10125,Palash Face Wash,Skincare,Mumbai,Farhan Qureshi,General trade,2,248.63,497.26
+2026-10-24,SO-10126,Cedar Shampoo 250ml,Haircare,Pune,Asha Kulkarni,E-commerce,4,173.14,692.56
+2026-10-24,SO-10127,Nimbus Hand Wash,Home,Bengaluru,Vikram Rao,General trade,8,114.05,912.4
+2026-10-24,SO-10128,Nimbus Hand Wash,Home,Jaipur,Kavya Sharma,Direct,8,119.27,954.16
+2026-10-26,SO-10129,Amber Electrolyte Tabs,Wellness,Bengaluru,Vikram Rao,General trade,2,301.46,602.92
+2026-10-26,SO-10130,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,Direct,4,183.64,734.56
+2026-10-26,SO-10131,Amber Vitamin C Gummies,Wellness,Mumbai,Farhan Qureshi,E-commerce,2,392.81,785.62
+2026-10-26,SO-10132,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,E-commerce,3,141.21,423.63
+2026-10-26,SO-10133,Nimbus Surface Spray,Home,Mumbai,Asha Kulkarni,General trade,6,158.19,949.14
+2026-10-26,SO-10134,Nimbus Surface Spray,Home,Bengaluru,Farhan Qureshi,Modern trade,6,158.0,948.0
+2026-10-26,SO-10135,Palash Day Cream,Skincare,Jaipur,Meera Iyer,Modern trade,2,377.23,754.46
+2026-10-26,SO-10136,Palash Day Cream,Skincare,Bengaluru,Arjun Nair,E-commerce,5,395.64,1978.2
+2026-10-26,SO-10137,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,Direct,3,130.24,390.72
+2026-10-26,SO-10138,Cedar Shampoo 250ml,Haircare,Bengaluru,Kavya Sharma,General trade,4,167.29,669.16
+2026-10-26,SO-10139,Nimbus Hand Wash,Home,Bengaluru,Vikram Rao,Modern trade,2,113.65,227.3
+2026-10-26,SO-10140,Amber Electrolyte Tabs,Wellness,Bengaluru,Arjun Nair,Modern trade,2,272.38,544.76
+2026-10-26,SO-10141,Palash Day Cream,Skincare,Hyderabad,Nisha Reddy,Direct,1,396.69,396.69
+2026-10-26,SO-10142,Nimbus Surface Spray,Home,Mumbai,Meera Iyer,Modern trade,3,157.84,473.52
+2026-10-26,SO-10143,Palash Face Wash,Skincare,Hyderabad,Nisha Reddy,Direct,1,238.85,238.85
+2026-10-26,SO-10144,Cedar Conditioner 250ml,Haircare,Hyderabad,Nisha Reddy,E-commerce,2,189.57,379.14
+2026-10-26,SO-10145,Nimbus Hand Wash,Home,Mumbai,Meera Iyer,E-commerce,5,128.93,644.65
+2026-10-26,SO-10146,Palash Face Wash,Skincare,Jaipur,Kavya Sharma,E-commerce,7,251.02,1757.14
+2026-10-26,SO-10147,Amber Electrolyte Tabs,Wellness,Pune,Arjun Nair,E-commerce,3,262.4,787.2
+2026-10-27,SO-10148,Palash Face Wash,Skincare,Mumbai,Kavya Sharma,Modern trade,4,234.48,937.92
+2026-10-27,SO-10149,Palash Day Cream,Skincare,Pune,Rohit Deshmukh,Modern trade,2,377.09,754.18
+2026-10-27,SO-10150,Cedar Shampoo 250ml,Haircare,Jaipur,Kavya Sharma,E-commerce,2,190.3,380.6
+2026-10-27,SO-10151,Amber Vitamin C Gummies,Wellness,Pune,Asha Kulkarni,E-commerce,4,447.63,1790.52
+2026-10-27,SO-10152,Cedar Conditioner 250ml,Haircare,Pune,Asha Kulkarni,General trade,1,189.72,189.72
+2026-10-27,SO-10153,Nimbus Surface Spray,Home,Mumbai,Meera Iyer,Modern trade,4,157.57,630.28
+2026-10-27,SO-10154,Palash Face Wash,Skincare,Mumbai,Farhan Qureshi,General trade,1,236.08,236.08
+2026-10-27,SO-10155,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,Direct,1,181.71,181.71
+2026-10-27,SO-10156,Cedar Conditioner 250ml,Haircare,Bengaluru,Nisha Reddy,Modern trade,1,197.32,197.32
+2026-10-27,SO-10157,Palash Day Cream,Skincare,Bengaluru,Vikram Rao,General trade,1,397.79,397.79
+2026-10-27,SO-10158,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,Direct,2,285.12,570.24
+2026-10-27,SO-10159,Nimbus Hand Wash,Home,Bengaluru,Asha Kulkarni,General trade,7,121.81,852.67
+2026-10-27,SO-10160,Palash Face Wash,Skincare,Bengaluru,Arjun Nair,E-commerce,2,220.64,441.28
+2026-10-27,SO-10161,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,E-commerce,2,158.44,316.88
+2026-10-27,SO-10162,Nimbus Hand Wash,Home,Pune,Rohit Deshmukh,Direct,3,129.09,387.27
+2026-10-27,SO-10163,Nimbus Surface Spray,Home,Bengaluru,Arjun Nair,Modern trade,10,157.84,1578.4
+2026-10-27,SO-10164,Palash Day Cream,Skincare,Hyderabad,Nisha Reddy,E-commerce,4,400.5,1602.0
+2026-10-27,SO-10165,Palash Face Wash,Skincare,Mumbai,Farhan Qureshi,E-commerce,2,217.62,435.24
+2026-10-27,SO-10166,Palash Day Cream,Skincare,Mumbai,Meera Iyer,General trade,3,370.59,1111.77
+2026-10-27,SO-10167,Amber Vitamin C Gummies,Wellness,Hyderabad,Nisha Reddy,Direct,1,427.81,427.81
+2026-10-27,SO-10168,Nimbus Surface Spray,Home,Mumbai,Meera Iyer,E-commerce,7,139.22,974.54
+2026-10-27,SO-10169,Nimbus Hand Wash,Home,Jaipur,Kavya Sharma,E-commerce,2,129.56,259.12
+2026-10-27,SO-10170,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,Direct,6,130.2,781.2
+2026-10-27,SO-10171,Amber Electrolyte Tabs,Wellness,Mumbai,Meera Iyer,Modern trade,2,299.69,599.38
+2026-10-28,SO-10172,Nimbus Surface Spray,Home,Pune,Farhan Qureshi,E-commerce,3,151.81,455.43
+2026-10-28,SO-10173,Palash Face Wash,Skincare,Mumbai,Farhan Qureshi,E-commerce,2,246.76,493.52
+2026-10-28,SO-10174,Nimbus Surface Spray,Home,Hyderabad,Nisha Reddy,Modern trade,2,139.86,279.72
+2026-10-28,SO-10175,Palash Day Cream,Skincare,Jaipur,Kavya Sharma,E-commerce,1,401.61,401.61
+2026-10-28,SO-10176,Cedar Shampoo 250ml,Haircare,Mumbai,Farhan Qureshi,Direct,2,189.52,379.04
+2026-10-28,SO-10177,Palash Day Cream,Skincare,Pune,Asha Kulkarni,E-commerce,1,376.04,376.04
+2026-10-28,SO-10178,Palash Day Cream,Skincare,Mumbai,Vikram Rao,Direct,4,399.31,1597.24
+2026-10-28,SO-10179,Amber Vitamin C Gummies,Wellness,Mumbai,Meera Iyer,E-commerce,1,393.25,393.25
+2026-10-28,SO-10180,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,Modern trade,1,263.08,263.08
+2026-10-28,SO-10181,Amber Electrolyte Tabs,Wellness,Pune,Asha Kulkarni,E-commerce,5,284.38,1421.9
+2026-10-28,SO-10182,Cedar Conditioner 250ml,Haircare,Bengaluru,Arjun Nair,Direct,1,199.97,199.97
+2026-10-28,SO-10183,Amber Electrolyte Tabs,Wellness,Pune,Rohit Deshmukh,General trade,3,301.34,904.02
+2026-10-28,SO-10184,Palash Day Cream,Skincare,Bengaluru,Arjun Nair,Direct,1,399.65,399.65
+2026-10-28,SO-10185,Cedar Conditioner 250ml,Haircare,Bengaluru,Arjun Nair,Direct,3,200.42,601.26
+2026-10-28,SO-10186,Nimbus Hand Wash,Home,Pune,Asha Kulkarni,E-commerce,3,122.88,368.64
+2026-10-28,SO-10187,Cedar Conditioner 250ml,Haircare,Mumbai,Farhan Qureshi,General trade,1,198.12,198.12
+2026-10-28,SO-10188,Amber Electrolyte Tabs,Wellness,Mumbai,Nisha Reddy,E-commerce,4,298.84,1195.36
+2026-10-28,SO-10189,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,Modern trade,4,160.48,641.92
+2026-10-28,SO-10190,Palash Day Cream,Skincare,Mumbai,Farhan Qureshi,Direct,3,398.27,1194.81
+2026-10-28,SO-10191,Nimbus Surface Spray,Home,Jaipur,Kavya Sharma,Direct,5,158.7,793.5
+2026-10-28,SO-10192,Nimbus Surface Spray,Home,Jaipur,Kavya Sharma,Modern trade,3,146.18,438.54
+2026-10-28,SO-10193,Cedar Conditioner 250ml,Haircare,Bengaluru,Vikram Rao,General trade,3,198.69,596.07
+2026-10-28,SO-10194,Nimbus Hand Wash,Home,Mumbai,Farhan Qureshi,General trade,2,119.79,239.58
+2026-10-29,SO-10195,Palash Day Cream,Skincare,Pune,Asha Kulkarni,General trade,2,401.49,802.98
+2026-10-29,SO-10196,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,E-commerce,4,277.53,1110.12
+2026-10-29,SO-10197,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,General trade,5,297.7,1488.5
+2026-10-29,SO-10198,Amber Electrolyte Tabs,Wellness,Bengaluru,Arjun Nair,Modern trade,5,300.82,1504.1
+2026-10-29,SO-10199,Palash Day Cream,Skincare,Pune,Rohit Deshmukh,Modern trade,1,377.76,377.76
+2026-10-29,SO-10200,Palash Day Cream,Skincare,Bengaluru,Arjun Nair,Modern trade,2,353.85,707.7
+2026-10-29,SO-10201,Amber Vitamin C Gummies,Wellness,Pune,Rohit Deshmukh,E-commerce,1,427.83,427.83
+2026-10-29,SO-10202,Amber Vitamin C Gummies,Wellness,Mumbai,Farhan Qureshi,General trade,2,410.1,820.2
+2026-10-29,SO-10203,Cedar Conditioner 250ml,Haircare,Pune,Asha Kulkarni,General trade,2,198.01,396.02
+2026-10-29,SO-10204,Nimbus Surface Spray,Home,Hyderabad,Farhan Qureshi,Direct,3,159.01,477.03
+2026-10-29,SO-10205,Palash Face Wash,Skincare,Bengaluru,Arjun Nair,E-commerce,3,246.68,740.04
+2026-10-29,SO-10206,Nimbus Hand Wash,Home,Pune,Asha Kulkarni,Direct,5,122.76,613.8
+2026-10-29,SO-10207,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,Modern trade,6,122.18,733.08
+2026-10-29,SO-10208,Cedar Shampoo 250ml,Haircare,Bengaluru,Vikram Rao,E-commerce,2,190.52,381.04
+2026-10-29,SO-10209,Palash Day Cream,Skincare,Hyderabad,Nisha Reddy,E-commerce,3,400.53,1201.59
+2026-10-29,SO-10210,Palash Day Cream,Skincare,Mumbai,Meera Iyer,E-commerce,3,400.81,1202.43
+2026-10-29,SO-10211,Nimbus Hand Wash,Home,Mumbai,Meera Iyer,General trade,6,129.8,778.8
+2026-10-29,SO-10212,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,General trade,7,128.72,901.04
+2026-10-29,SO-10213,Amber Vitamin C Gummies,Wellness,Hyderabad,Nisha Reddy,Modern trade,5,451.13,2255.65
+2026-10-29,SO-10214,Cedar Conditioner 250ml,Haircare,Jaipur,Kavya Sharma,Modern trade,2,175.81,351.62
+2026-10-29,SO-10215,Cedar Shampoo 250ml,Haircare,Pune,Rohit Deshmukh,E-commerce,1,173.31,173.31
+2026-10-29,SO-10216,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,E-commerce,3,160.23,480.69
+2026-10-29,SO-10217,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,Direct,2,145.72,291.44
+2026-10-29,SO-10218,Cedar Shampoo 250ml,Haircare,Jaipur,Kavya Sharma,E-commerce,2,175.46,350.92
+2026-10-29,SO-10219,Cedar Shampoo 250ml,Haircare,Bengaluru,Arjun Nair,E-commerce,1,175.17,175.17
+2026-10-29,SO-10220,Amber Vitamin C Gummies,Wellness,Bengaluru,Arjun Nair,Modern trade,1,452.2,452.2
+2026-10-29,SO-10221,Cedar Shampoo 250ml,Haircare,Mumbai,Vikram Rao,E-commerce,3,167.17,501.51
+2026-10-30,SO-10222,Cedar Shampoo 250ml,Haircare,Bengaluru,Arjun Nair,Direct,3,188.75,566.25
+2026-10-30,SO-10223,Amber Electrolyte Tabs,Wellness,Mumbai,Meera Iyer,Modern trade,2,301.09,602.18
+2026-10-30,SO-10224,Palash Day Cream,Skincare,Pune,Vikram Rao,General trade,1,399.07,399.07
+2026-10-30,SO-10225,Palash Face Wash,Skincare,Pune,Vikram Rao,General trade,2,248.38,496.76
+2026-10-30,SO-10226,Amber Vitamin C Gummies,Wellness,Hyderabad,Meera Iyer,E-commerce,6,415.49,2492.94
+2026-10-30,SO-10227,Nimbus Hand Wash,Home,Pune,Farhan Qureshi,Modern trade,4,122.6,490.4
+2026-10-30,SO-10228,Palash Face Wash,Skincare,Jaipur,Kavya Sharma,Modern trade,3,234.36,703.08
+2026-10-30,SO-10229,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,Direct,2,298.07,596.14
+2026-10-30,SO-10230,Palash Face Wash,Skincare,Bengaluru,Vikram Rao,E-commerce,7,251.3,1759.1
+2026-10-30,SO-10231,Palash Day Cream,Skincare,Mumbai,Meera Iyer,General trade,1,348.37,348.37
+2026-10-30,SO-10232,Palash Day Cream,Skincare,Bengaluru,Arjun Nair,E-commerce,1,396.34,396.34
+2026-10-30,SO-10233,Palash Face Wash,Skincare,Bengaluru,Arjun Nair,Modern trade,2,234.76,469.52
+2026-10-30,SO-10234,Amber Electrolyte Tabs,Wellness,Pune,Asha Kulkarni,General trade,2,261.97,523.94
+2026-10-30,SO-10235,Nimbus Surface Spray,Home,Mumbai,Farhan Qureshi,Modern trade,4,145.62,582.48
+2026-10-30,SO-10236,Cedar Conditioner 250ml,Haircare,Pune,Asha Kulkarni,Direct,2,197.29,394.58
+2026-10-30,SO-10237,Amber Electrolyte Tabs,Wellness,Pune,Rohit Deshmukh,General trade,2,281.29,562.58
+2026-10-30,SO-10238,Palash Face Wash,Skincare,Bengaluru,Vikram Rao,Direct,1,227.81,227.81
+2026-10-30,SO-10239,Amber Vitamin C Gummies,Wellness,Hyderabad,Rohit Deshmukh,E-commerce,2,416.86,833.72
+2026-10-30,SO-10240,Cedar Shampoo 250ml,Haircare,Bengaluru,Arjun Nair,General trade,3,187.93,563.79
+2026-10-30,SO-10241,Cedar Shampoo 250ml,Haircare,Hyderabad,Nisha Reddy,E-commerce,2,174.89,349.78
+2026-10-30,SO-10242,Nimbus Surface Spray,Home,Pune,Asha Kulkarni,General trade,8,139.25,1114.0
+2026-10-30,SO-10243,Amber Vitamin C Gummies,Wellness,Jaipur,Farhan Qureshi,Modern trade,1,449.89,449.89
+2026-10-30,SO-10244,Palash Day Cream,Skincare,Pune,Rohit Deshmukh,General trade,1,395.78,395.78
+2026-10-30,SO-10245,Cedar Conditioner 250ml,Haircare,Mumbai,Meera Iyer,Direct,2,182.84,365.68
+2026-10-30,SO-10246,Amber Electrolyte Tabs,Wellness,Hyderabad,Kavya Sharma,Modern trade,7,274.55,1921.85
+2026-10-30,SO-10247,Palash Day Cream,Skincare,Jaipur,Meera Iyer,General trade,2,380.23,760.46
+2026-10-31,SO-10248,Cedar Conditioner 250ml,Haircare,Mumbai,Meera Iyer,General trade,2,175.74,351.48
+2026-10-31,SO-10249,Nimbus Hand Wash,Home,Bengaluru,Arjun Nair,E-commerce,3,122.57,367.71
+2026-10-31,SO-10250,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,E-commerce,1,424.04,424.04
+2026-10-31,SO-10251,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,Modern trade,4,151.0,604.0
+2026-10-31,SO-10252,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,General trade,4,112.48,449.92
+2026-10-31,SO-10253,Palash Face Wash,Skincare,Bengaluru,Arjun Nair,General trade,2,220.37,440.74
+2026-10-31,SO-10254,Palash Face Wash,Skincare,Bengaluru,Vikram Rao,E-commerce,3,230.31,690.93
+2026-10-31,SO-10255,Amber Vitamin C Gummies,Wellness,Hyderabad,Nisha Reddy,Modern trade,1,391.95,391.95
+2026-10-31,SO-10256,Nimbus Surface Spray,Home,Jaipur,Kavya Sharma,General trade,7,159.78,1118.46
+2026-10-31,SO-10257,Nimbus Hand Wash,Home,Pune,Asha Kulkarni,Direct,4,128.54,514.16
+2026-10-31,SO-10258,Nimbus Surface Spray,Home,Hyderabad,Nisha Reddy,General trade,9,158.36,1425.24
+2026-10-31,SO-10259,Palash Day Cream,Skincare,Pune,Rohit Deshmukh,Modern trade,3,376.48,1129.44
+2026-10-31,SO-10260,Amber Electrolyte Tabs,Wellness,Jaipur,Kavya Sharma,Modern trade,1,299.2,299.2
+2026-10-31,SO-10261,Cedar Shampoo 250ml,Haircare,Bengaluru,Arjun Nair,General trade,4,188.0,752.0
+2026-10-31,SO-10262,Nimbus Surface Spray,Home,Pune,Kavya Sharma,Direct,2,147.51,295.02
+2026-10-31,SO-10263,Palash Day Cream,Skincare,Jaipur,Kavya Sharma,Modern trade,1,399.34,399.34
+2026-10-31,SO-10264,Palash Day Cream,Skincare,Mumbai,Meera Iyer,E-commerce,4,367.12,1468.48
+2026-10-31,SO-10265,Cedar Conditioner 250ml,Haircare,Jaipur,Kavya Sharma,Modern trade,2,189.9,379.8
+2026-10-31,SO-10266,Nimbus Hand Wash,Home,Jaipur,Kavya Sharma,E-commerce,9,128.94,1160.46
+2026-10-31,SO-10267,Amber Electrolyte Tabs,Wellness,Mumbai,Meera Iyer,E-commerce,1,272.72,272.72
+2026-10-31,SO-10268,Palash Face Wash,Skincare,Mumbai,Meera Iyer,General trade,6,248.0,1488.0
+2026-11-02,SO-10269,Nimbus Hand Wash,Home,Bengaluru,Meera Iyer,General trade,5,117.89,589.45
+2026-11-02,SO-10270,Amber Electrolyte Tabs,Wellness,Pune,Rohit Deshmukh,General trade,11,298.12,3279.32
+2026-11-02,SO-10271,Palash Day Cream,Skincare,Jaipur,Kavya Sharma,Modern trade,3,401.97,1205.91
+2026-11-02,SO-10272,Cedar Conditioner 250ml,Haircare,Pune,Asha Kulkarni,Modern trade,2,181.82,363.64
+2026-11-02,SO-10273,Amber Electrolyte Tabs,Wellness,Pune,Asha Kulkarni,General trade,1,264.65,264.65
+2026-11-02,SO-10274,Cedar Shampoo 250ml,Haircare,Pune,Rohit Deshmukh,Direct,2,166.75,333.5
+2026-11-02,SO-10275,Nimbus Hand Wash,Home,Mumbai,Meera Iyer,E-commerce,3,121.37,364.11
+2026-11-02,SO-10276,Palash Face Wash,Skincare,Mumbai,Meera Iyer,E-commerce,1,246.52,246.52
+2026-11-02,SO-10277,Nimbus Surface Spray,Home,Pune,Rohit Deshmukh,General trade,6,147.51,885.06
+2026-11-02,SO-10278,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,E-commerce,4,160.28,641.12
+2026-11-02,SO-10279,Palash Face Wash,Skincare,Hyderabad,Nisha Reddy,E-commerce,2,234.7,469.4
+2026-11-02,SO-10280,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,Modern trade,3,198.24,594.72
+2026-11-02,SO-10281,Amber Vitamin C Gummies,Wellness,Bengaluru,Arjun Nair,E-commerce,1,448.93,448.93
+2026-11-02,SO-10282,Amber Electrolyte Tabs,Wellness,Hyderabad,Farhan Qureshi,E-commerce,2,300.39,600.78
+2026-11-02,SO-10283,Amber Vitamin C Gummies,Wellness,Mumbai,Farhan Qureshi,E-commerce,6,453.39,2720.34
+2026-11-02,SO-10284,Cedar Conditioner 250ml,Haircare,Bengaluru,Vikram Rao,Modern trade,3,197.55,592.65
+2026-11-02,SO-10285,Cedar Conditioner 250ml,Haircare,Hyderabad,Farhan Qureshi,Modern trade,2,198.18,396.36
+2026-11-02,SO-10286,Amber Vitamin C Gummies,Wellness,Jaipur,Kavya Sharma,General trade,1,444.66,444.66
+2026-11-02,SO-10287,Nimbus Hand Wash,Home,Jaipur,Arjun Nair,E-commerce,4,123.42,493.68
+2026-11-02,SO-10288,Palash Face Wash,Skincare,Jaipur,Kavya Sharma,General trade,1,249.97,249.97
+2026-11-02,SO-10289,Nimbus Hand Wash,Home,Pune,Asha Kulkarni,E-commerce,6,130.12,780.72
+2026-11-02,SO-10290,Cedar Conditioner 250ml,Haircare,Bengaluru,Vikram Rao,General trade,2,198.45,396.9
+2026-11-02,SO-10291,Palash Face Wash,Skincare,Hyderabad,Nisha Reddy,Modern trade,2,250.6,501.2
+2026-11-02,SO-10292,Amber Electrolyte Tabs,Wellness,Mumbai,Farhan Qureshi,General trade,3,286.75,860.25
+2026-11-03,SO-10293,Nimbus Surface Spray,Home,Hyderabad,Nisha Reddy,Modern trade,2,158.34,316.68
+2026-11-03,SO-10294,Nimbus Hand Wash,Home,Jaipur,Vikram Rao,Modern trade,3,119.37,358.11
+2026-11-03,SO-10295,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,E-commerce,2,198.05,396.1
+2026-11-03,SO-10296,Nimbus Surface Spray,Home,Bengaluru,Rohit Deshmukh,E-commerce,4,146.56,586.24
+2026-11-03,SO-10297,Cedar Conditioner 250ml,Haircare,Hyderabad,Asha Kulkarni,Direct,1,181.89,181.89
+2026-11-03,SO-10298,Cedar Shampoo 250ml,Haircare,Bengaluru,Arjun Nair,General trade,4,187.33,749.32
+2026-11-03,SO-10299,Nimbus Hand Wash,Home,Bengaluru,Arjun Nair,E-commerce,3,117.84,353.52
+2026-11-03,SO-10300,Cedar Shampoo 250ml,Haircare,Pune,Asha Kulkarni,Modern trade,1,173.33,173.33
+2026-11-03,SO-10301,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,General trade,2,275.12,550.24
+2026-11-03,SO-10302,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,General trade,3,281.63,844.89
+2026-11-03,SO-10303,Nimbus Surface Spray,Home,Jaipur,Kavya Sharma,Modern trade,4,160.07,640.28
+2026-11-03,SO-10304,Palash Face Wash,Skincare,Pune,Rohit Deshmukh,Modern trade,3,248.56,745.68
+2026-11-03,SO-10305,Palash Face Wash,Skincare,Mumbai,Farhan Qureshi,General trade,1,250.57,250.57
+2026-11-03,SO-10306,Palash Face Wash,Skincare,Jaipur,Kavya Sharma,E-commerce,2,247.3,494.6
+2026-11-03,SO-10307,Cedar Conditioner 250ml,Haircare,Pune,Vikram Rao,E-commerce,2,182.7,365.4
+2026-11-03,SO-10308,Palash Face Wash,Skincare,Mumbai,Meera Iyer,General trade,1,250.58,250.58
+2026-11-03,SO-10309,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,Modern trade,1,451.76,451.76
+2026-11-03,SO-10310,Nimbus Surface Spray,Home,Pune,Rohit Deshmukh,E-commerce,4,150.79,603.16
+2026-11-03,SO-10311,Nimbus Surface Spray,Home,Bengaluru,Arjun Nair,General trade,4,140.98,563.92
+2026-11-03,SO-10312,Amber Electrolyte Tabs,Wellness,Mumbai,Farhan Qureshi,General trade,3,262.04,786.12
+2026-11-04,SO-10313,Palash Face Wash,Skincare,Mumbai,Farhan Qureshi,General trade,1,251.05,251.05
+2026-11-04,SO-10314,Cedar Shampoo 250ml,Haircare,Mumbai,Farhan Qureshi,Direct,3,166.73,500.19
+2026-11-04,SO-10315,Nimbus Surface Spray,Home,Pune,Rohit Deshmukh,Modern trade,5,160.14,800.7
+2026-11-04,SO-10316,Amber Vitamin C Gummies,Wellness,Mumbai,Meera Iyer,E-commerce,3,413.5,1240.5
+2026-11-04,SO-10317,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,General trade,5,145.87,729.35
+2026-11-04,SO-10318,Nimbus Hand Wash,Home,Pune,Rohit Deshmukh,Modern trade,2,119.23,238.46
+2026-11-04,SO-10319,Amber Vitamin C Gummies,Wellness,Jaipur,Kavya Sharma,Modern trade,2,452.77,905.54
+2026-11-04,SO-10320,Amber Vitamin C Gummies,Wellness,Mumbai,Farhan Qureshi,E-commerce,6,422.98,2537.88
+2026-11-04,SO-10321,Amber Electrolyte Tabs,Wellness,Bengaluru,Arjun Nair,General trade,3,261.24,783.72
+2026-11-04,SO-10322,Palash Day Cream,Skincare,Pune,Rohit Deshmukh,Modern trade,1,350.16,350.16
+2026-11-04,SO-10323,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,Direct,11,300.25,3302.75
+2026-11-04,SO-10324,Palash Face Wash,Skincare,Jaipur,Kavya Sharma,Modern trade,1,248.38,248.38
+2026-11-04,SO-10325,Palash Face Wash,Skincare,Hyderabad,Nisha Reddy,General trade,3,251.11,753.33
+2026-11-04,SO-10326,Amber Vitamin C Gummies,Wellness,Bengaluru,Farhan Qureshi,E-commerce,6,413.0,2478.0
+2026-11-04,SO-10327,Palash Day Cream,Skincare,Hyderabad,Nisha Reddy,Modern trade,1,395.09,395.09
+2026-11-04,SO-10328,Cedar Shampoo 250ml,Haircare,Bengaluru,Arjun Nair,Modern trade,2,189.55,379.1
+2026-11-04,SO-10329,Cedar Conditioner 250ml,Haircare,Hyderabad,Nisha Reddy,Direct,2,199.38,398.76
+2026-11-04,SO-10330,Palash Day Cream,Skincare,Pune,Asha Kulkarni,E-commerce,4,364.45,1457.8
+2026-11-04,SO-10331,Palash Day Cream,Skincare,Hyderabad,Nisha Reddy,Modern trade,2,364.33,728.66
+2026-11-04,SO-10332,Palash Face Wash,Skincare,Bengaluru,Vikram Rao,Modern trade,4,227.36,909.44
+2026-11-04,SO-10333,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,General trade,5,199.36,996.8
+2026-11-05,SO-10334,Nimbus Hand Wash,Home,Mumbai,Farhan Qureshi,E-commerce,10,123.29,1232.9
+2026-11-05,SO-10335,Amber Electrolyte Tabs,Wellness,Bengaluru,Arjun Nair,General trade,5,296.6,1483.0
+2026-11-05,SO-10336,Palash Face Wash,Skincare,Pune,Rohit Deshmukh,General trade,2,220.28,440.56
+2026-11-05,SO-10337,Palash Face Wash,Skincare,Pune,Rohit Deshmukh,Modern trade,3,217.33,651.99
+2026-11-05,SO-10338,Cedar Conditioner 250ml,Haircare,Pune,Asha Kulkarni,Modern trade,3,199.96,599.88
+2026-11-05,SO-10339,Amber Vitamin C Gummies,Wellness,Mumbai,Meera Iyer,E-commerce,3,396.09,1188.27
+2026-11-05,SO-10340,Nimbus Surface Spray,Home,Mumbai,Farhan Qureshi,E-commerce,7,145.14,1015.98
+2026-11-05,SO-10341,Cedar Conditioner 250ml,Haircare,Mumbai,Meera Iyer,E-commerce,3,184.51,553.53
+2026-11-05,SO-10342,Cedar Shampoo 250ml,Haircare,Pune,Asha Kulkarni,Modern trade,8,190.87,1526.96
+2026-11-05,SO-10343,Palash Face Wash,Skincare,Bengaluru,Arjun Nair,Direct,6,249.74,1498.44
+2026-11-05,SO-10344,Cedar Conditioner 250ml,Haircare,Pune,Asha Kulkarni,General trade,2,181.55,363.1
+2026-11-05,SO-10345,Amber Vitamin C Gummies,Wellness,Bengaluru,Asha Kulkarni,E-commerce,4,453.17,1812.68
+2026-11-05,SO-10346,Amber Electrolyte Tabs,Wellness,Pune,Asha Kulkarni,Modern trade,2,273.11,546.22
+2026-11-05,SO-10347,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,Modern trade,5,128.26,641.3
+2026-11-05,SO-10348,Cedar Conditioner 250ml,Haircare,Mumbai,Meera Iyer,General trade,3,190.7,572.1
+2026-11-05,SO-10349,Palash Day Cream,Skincare,Bengaluru,Arjun Nair,E-commerce,10,382.59,3825.9
+2026-11-05,SO-10350,Amber Vitamin C Gummies,Wellness,Hyderabad,Nisha Reddy,General trade,2,449.86,899.72
+2026-11-05,SO-10351,Amber Vitamin C Gummies,Wellness,Mumbai,Farhan Qureshi,Modern trade,7,409.47,2866.29
+2026-11-05,SO-10352,Cedar Conditioner 250ml,Haircare,Bengaluru,Vikram Rao,Modern trade,4,197.29,789.16
+2026-11-05,SO-10353,Palash Face Wash,Skincare,Bengaluru,Arjun Nair,General trade,1,248.99,248.99
+2026-11-05,SO-10354,Amber Vitamin C Gummies,Wellness,Pune,Asha Kulkarni,Modern trade,5,451.25,2256.25
+2026-11-05,SO-10355,Cedar Shampoo 250ml,Haircare,Hyderabad,Nisha Reddy,E-commerce,1,189.26,189.26
+2026-11-05,SO-10356,Amber Electrolyte Tabs,Wellness,Jaipur,Kavya Sharma,General trade,4,297.28,1189.12
+2026-11-05,SO-10357,Nimbus Hand Wash,Home,Bengaluru,Arjun Nair,General trade,3,128.64,385.92
+2026-11-05,SO-10358,Nimbus Surface Spray,Home,Bengaluru,Arjun Nair,E-commerce,5,147.72,738.6
+2026-11-05,SO-10359,Cedar Conditioner 250ml,Haircare,Mumbai,Farhan Qureshi,General trade,9,199.16,1792.44
+2026-11-05,SO-10360,Nimbus Hand Wash,Home,Jaipur,Kavya Sharma,E-commerce,8,122.8,982.4
+2026-11-05,SO-10361,Nimbus Hand Wash,Home,Bengaluru,Arjun Nair,General trade,4,129.73,518.92
+2026-11-06,SO-10362,Amber Vitamin C Gummies,Wellness,Pune,Asha Kulkarni,E-commerce,3,416.67,1250.01
+2026-11-06,SO-10363,Palash Day Cream,Skincare,Hyderabad,Nisha Reddy,General trade,5,397.9,1989.5
+2026-11-06,SO-10364,Palash Day Cream,Skincare,Hyderabad,Nisha Reddy,E-commerce,2,401.1,802.2
+2026-11-06,SO-10365,Cedar Conditioner 250ml,Haircare,Mumbai,Meera Iyer,E-commerce,3,175.2,525.6
+2026-11-06,SO-10366,Palash Face Wash,Skincare,Bengaluru,Vikram Rao,E-commerce,13,221.2,2875.6
+2026-11-06,SO-10367,Amber Vitamin C Gummies,Wellness,Pune,Asha Kulkarni,Modern trade,9,450.13,4051.17
+2026-11-06,SO-10368,Amber Vitamin C Gummies,Wellness,Pune,Asha Kulkarni,General trade,5,446.63,2233.15
+2026-11-06,SO-10369,Amber Electrolyte Tabs,Wellness,Jaipur,Kavya Sharma,E-commerce,6,296.84,1781.04
+2026-11-06,SO-10370,Cedar Conditioner 250ml,Haircare,Bengaluru,Arjun Nair,General trade,1,199.98,199.98
+2026-11-06,SO-10371,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,Modern trade,3,122.69,368.07
+2026-11-06,SO-10372,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,Direct,4,409.77,1639.08
+2026-11-06,SO-10373,Cedar Shampoo 250ml,Haircare,Pune,Rohit Deshmukh,Modern trade,13,190.33,2474.29
+2026-11-06,SO-10374,Palash Face Wash,Skincare,Pune,Kavya Sharma,General trade,6,227.31,1363.86
+2026-11-06,SO-10375,Nimbus Hand Wash,Home,Bengaluru,Vikram Rao,Modern trade,1,117.96,117.96
+2026-11-06,SO-10376,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,Modern trade,2,449.2,898.4
+2026-11-06,SO-10377,Amber Vitamin C Gummies,Wellness,Mumbai,Farhan Qureshi,Modern trade,2,445.32,890.64
+2026-11-06,SO-10378,Nimbus Hand Wash,Home,Pune,Asha Kulkarni,Modern trade,8,118.66,949.28
+2026-11-06,SO-10379,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,Direct,1,187.41,187.41
+2026-11-06,SO-10380,Palash Day Cream,Skincare,Pune,Asha Kulkarni,E-commerce,2,399.63,799.26
+2026-11-06,SO-10381,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,Direct,3,146.59,439.77
+2026-11-06,SO-10382,Palash Face Wash,Skincare,Bengaluru,Vikram Rao,General trade,1,217.16,217.16
+2026-11-06,SO-10383,Nimbus Hand Wash,Home,Hyderabad,Meera Iyer,E-commerce,4,128.67,514.68
+2026-11-06,SO-10384,Nimbus Surface Spray,Home,Mumbai,Nisha Reddy,E-commerce,5,146.54,732.7
+2026-11-07,SO-10385,Nimbus Hand Wash,Home,Bengaluru,Arjun Nair,General trade,5,112.49,562.45
+2026-11-07,SO-10386,Palash Day Cream,Skincare,Pune,Asha Kulkarni,E-commerce,3,379.54,1138.62
+2026-11-07,SO-10387,Palash Face Wash,Skincare,Mumbai,Farhan Qureshi,Direct,4,218.38,873.52
+2026-11-07,SO-10388,Palash Day Cream,Skincare,Pune,Rohit Deshmukh,E-commerce,2,349.28,698.56
+2026-11-07,SO-10389,Cedar Conditioner 250ml,Haircare,Jaipur,Kavya Sharma,Modern trade,3,184.53,553.59
+2026-11-07,SO-10390,Palash Face Wash,Skincare,Mumbai,Asha Kulkarni,General trade,3,229.29,687.87
+2026-11-07,SO-10391,Palash Face Wash,Skincare,Hyderabad,Kavya Sharma,General trade,3,234.37,703.11
+2026-11-07,SO-10392,Nimbus Hand Wash,Home,Bengaluru,Vikram Rao,E-commerce,7,129.88,909.16
+2026-11-07,SO-10393,Amber Vitamin C Gummies,Wellness,Bengaluru,Arjun Nair,E-commerce,6,393.05,2358.3
+2026-11-07,SO-10394,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,General trade,2,190.45,380.9
+2026-11-07,SO-10395,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,General trade,7,157.89,1105.23
+2026-11-07,SO-10396,Nimbus Hand Wash,Home,Mumbai,Farhan Qureshi,E-commerce,6,122.48,734.88
+2026-11-07,SO-10397,Palash Face Wash,Skincare,Bengaluru,Vikram Rao,Modern trade,3,250.3,750.9
+2026-11-07,SO-10398,Palash Face Wash,Skincare,Pune,Rohit Deshmukh,E-commerce,1,220.51,220.51
+2026-11-07,SO-10399,Amber Electrolyte Tabs,Wellness,Jaipur,Asha Kulkarni,Direct,2,264.74,529.48
+2026-11-07,SO-10400,Nimbus Hand Wash,Home,Mumbai,Farhan Qureshi,Direct,5,128.69,643.45
+2026-11-07,SO-10401,Amber Vitamin C Gummies,Wellness,Hyderabad,Nisha Reddy,General trade,1,450.5,450.5
+2026-11-07,SO-10402,Palash Face Wash,Skincare,Mumbai,Meera Iyer,Direct,3,250.68,752.04
+2026-11-07,SO-10403,Nimbus Surface Spray,Home,Bengaluru,Arjun Nair,General trade,6,139.57,837.42
+2026-11-07,SO-10404,Nimbus Surface Spray,Home,Pune,Asha Kulkarni,E-commerce,6,138.69,832.14
+2026-11-07,SO-10405,Palash Day Cream,Skincare,Hyderabad,Meera Iyer,General trade,3,396.79,1190.37
+2026-11-09,SO-10406,Amber Vitamin C Gummies,Wellness,Jaipur,Kavya Sharma,E-commerce,3,445.97,1337.91
+2026-11-09,SO-10407,Cedar Conditioner 250ml,Haircare,Jaipur,Kavya Sharma,General trade,3,184.49,553.47
+2026-11-09,SO-10408,Palash Face Wash,Skincare,Pune,Rohit Deshmukh,General trade,3,250.58,751.74
+2026-11-09,SO-10409,Cedar Conditioner 250ml,Haircare,Bengaluru,Vikram Rao,Modern trade,2,188.01,376.02
+2026-11-09,SO-10410,Palash Face Wash,Skincare,Mumbai,Farhan Qureshi,Modern trade,5,250.79,1253.95
+2026-11-09,SO-10411,Nimbus Hand Wash,Home,Bengaluru,Arjun Nair,E-commerce,6,114.61,687.66
+2026-11-09,SO-10412,Palash Day Cream,Skincare,Bengaluru,Arjun Nair,Modern trade,1,396.04,396.04
+2026-11-09,SO-10413,Palash Face Wash,Skincare,Pune,Nisha Reddy,E-commerce,3,250.67,752.01
+2026-11-09,SO-10414,Nimbus Surface Spray,Home,Pune,Asha Kulkarni,Modern trade,6,158.88,953.28
+2026-11-09,SO-10415,Amber Electrolyte Tabs,Wellness,Jaipur,Kavya Sharma,General trade,4,298.68,1194.72
+2026-11-09,SO-10416,Amber Electrolyte Tabs,Wellness,Mumbai,Meera Iyer,General trade,2,298.75,597.5
+2026-11-09,SO-10417,Amber Vitamin C Gummies,Wellness,Mumbai,Meera Iyer,E-commerce,1,450.29,450.29
+2026-11-09,SO-10418,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,E-commerce,2,121.57,243.14
+2026-11-09,SO-10419,Palash Face Wash,Skincare,Pune,Asha Kulkarni,General trade,1,217.55,217.55
+2026-11-09,SO-10420,Cedar Conditioner 250ml,Haircare,Bengaluru,Arjun Nair,General trade,3,197.38,592.14
+2026-11-09,SO-10421,Cedar Shampoo 250ml,Haircare,Jaipur,Rohit Deshmukh,E-commerce,3,174.59,523.77
+2026-11-09,SO-10422,Palash Face Wash,Skincare,Pune,Asha Kulkarni,General trade,1,227.43,227.43
+2026-11-09,SO-10423,Palash Face Wash,Skincare,Jaipur,Kavya Sharma,General trade,3,247.44,742.32
+2026-11-09,SO-10424,Nimbus Surface Spray,Home,Bengaluru,Arjun Nair,General trade,10,157.84,1578.4
+2026-11-09,SO-10425,Palash Face Wash,Skincare,Mumbai,Meera Iyer,E-commerce,4,246.81,987.24
+2026-11-09,SO-10426,Cedar Shampoo 250ml,Haircare,Mumbai,Farhan Qureshi,General trade,2,174.41,348.82
+2026-11-09,SO-10427,Palash Day Cream,Skincare,Pune,Rohit Deshmukh,General trade,1,396.55,396.55
+2026-11-09,SO-10428,Cedar Shampoo 250ml,Haircare,Pune,Asha Kulkarni,Modern trade,4,165.39,661.56
+2026-11-09,SO-10429,Nimbus Hand Wash,Home,Mumbai,Farhan Qureshi,Modern trade,5,119.74,598.7
+2026-11-09,SO-10430,Palash Face Wash,Skincare,Hyderabad,Nisha Reddy,General trade,2,247.41,494.82
+2026-11-10,SO-10431,Cedar Shampoo 250ml,Haircare,Bengaluru,Arjun Nair,E-commerce,6,188.54,1131.24
+2026-11-10,SO-10432,Nimbus Surface Spray,Home,Bengaluru,Asha Kulkarni,Modern trade,2,158.58,317.16
+2026-11-10,SO-10433,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,Direct,2,451.11,902.22
+2026-11-10,SO-10434,Cedar Conditioner 250ml,Haircare,Mumbai,Farhan Qureshi,Modern trade,5,190.77,953.85
+2026-11-10,SO-10435,Nimbus Surface Spray,Home,Bengaluru,Arjun Nair,Modern trade,5,160.32,801.6
+2026-11-10,SO-10436,Cedar Conditioner 250ml,Haircare,Hyderabad,Nisha Reddy,General trade,3,198.63,595.89
+2026-11-10,SO-10437,Amber Electrolyte Tabs,Wellness,Bengaluru,Vikram Rao,E-commerce,6,276.88,1661.28
+2026-11-10,SO-10438,Cedar Shampoo 250ml,Haircare,Jaipur,Kavya Sharma,General trade,3,189.14,567.42
+2026-11-10,SO-10439,Palash Face Wash,Skincare,Pune,Asha Kulkarni,Direct,2,218.71,437.42
+2026-11-10,SO-10440,Palash Face Wash,Skincare,Hyderabad,Nisha Reddy,E-commerce,4,250.84,1003.36
+2026-11-10,SO-10441,Cedar Shampoo 250ml,Haircare,Hyderabad,Nisha Reddy,E-commerce,1,174.32,174.32
+2026-11-10,SO-10442,Cedar Conditioner 250ml,Haircare,Jaipur,Meera Iyer,General trade,5,183.36,916.8
+2026-11-10,SO-10443,Cedar Shampoo 250ml,Haircare,Pune,Rohit Deshmukh,Modern trade,3,187.57,562.71
+2026-11-10,SO-10444,Amber Electrolyte Tabs,Wellness,Bengaluru,Vikram Rao,Modern trade,5,301.51,1507.55
+2026-11-10,SO-10445,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,E-commerce,2,273.9,547.8
+2026-11-10,SO-10446,Palash Day Cream,Skincare,Hyderabad,Nisha Reddy,Modern trade,6,381.14,2286.84
+2026-11-10,SO-10447,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,Modern trade,5,184.61,923.05
+2026-11-10,SO-10448,Nimbus Hand Wash,Home,Mumbai,Meera Iyer,General trade,3,114.0,342.0
+2026-11-10,SO-10449,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,Modern trade,10,122.75,1227.5
+2026-11-10,SO-10450,Cedar Conditioner 250ml,Haircare,Mumbai,Meera Iyer,Modern trade,1,176.0,176.0
+2026-11-10,SO-10451,Palash Day Cream,Skincare,Jaipur,Rohit Deshmukh,E-commerce,2,353.11,706.22
+2026-11-10,SO-10452,Amber Vitamin C Gummies,Wellness,Pune,Rohit Deshmukh,Modern trade,1,425.5,425.5
+2026-11-10,SO-10453,Nimbus Hand Wash,Home,Pune,Asha Kulkarni,Direct,3,128.52,385.56
+2026-11-10,SO-10454,Nimbus Surface Spray,Home,Jaipur,Kavya Sharma,Direct,3,157.83,473.49
+2026-11-10,SO-10455,Nimbus Hand Wash,Home,Bengaluru,Vikram Rao,General trade,6,128.18,769.08
+2026-11-10,SO-10456,Cedar Shampoo 250ml,Haircare,Bengaluru,Arjun Nair,E-commerce,1,179.56,179.56
+2026-11-10,SO-10457,Cedar Conditioner 250ml,Haircare,Pune,Asha Kulkarni,General trade,4,181.57,726.28
+2026-11-10,SO-10458,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,E-commerce,3,121.84,365.52
+2026-11-10,SO-10459,Nimbus Hand Wash,Home,Pune,Arjun Nair,Modern trade,4,117.56,470.24
+2026-11-10,SO-10460,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,Modern trade,4,188.09,752.36
+2026-11-10,SO-10461,Nimbus Hand Wash,Home,Pune,Asha Kulkarni,General trade,2,113.95,227.9
+2026-11-10,SO-10462,Cedar Shampoo 250ml,Haircare,Jaipur,Arjun Nair,Direct,2,179.22,358.44
+2026-11-10,SO-10463,Cedar Shampoo 250ml,Haircare,Mumbai,Farhan Qureshi,Direct,1,174.08,174.08
+2026-11-10,SO-10464,Cedar Conditioner 250ml,Haircare,Mumbai,Farhan Qureshi,Direct,2,197.75,395.5
+2026-11-10,SO-10465,Nimbus Surface Spray,Home,Hyderabad,Nisha Reddy,General trade,7,144.98,1014.86
+2026-11-10,SO-10466,Nimbus Surface Spray,Home,Pune,Asha Kulkarni,General trade,5,160.25,801.25
+2026-11-10,SO-10467,Nimbus Hand Wash,Home,Jaipur,Kavya Sharma,General trade,4,117.96,471.84
+2026-11-10,SO-10468,Nimbus Hand Wash,Home,Bengaluru,Vikram Rao,Modern trade,5,130.01,650.05
+2026-11-11,SO-10469,Nimbus Hand Wash,Home,Mumbai,Meera Iyer,Modern trade,7,119.46,836.22
+2026-11-11,SO-10470,Amber Electrolyte Tabs,Wellness,Pune,Arjun Nair,E-commerce,2,298.19,596.38
+2026-11-11,SO-10471,Palash Day Cream,Skincare,Jaipur,Kavya Sharma,E-commerce,2,402.42,804.84
+2026-11-11,SO-10472,Palash Face Wash,Skincare,Pune,Nisha Reddy,Modern trade,2,218.72,437.44
+2026-11-11,SO-10473,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,General trade,2,157.86,315.72
+2026-11-11,SO-10474,Nimbus Surface Spray,Home,Pune,Asha Kulkarni,E-commerce,4,159.81,639.24
+2026-11-11,SO-10475,Amber Vitamin C Gummies,Wellness,Mumbai,Meera Iyer,E-commerce,1,447.87,447.87
+2026-11-11,SO-10476,Amber Electrolyte Tabs,Wellness,Jaipur,Nisha Reddy,Modern trade,3,299.41,898.23
+2026-11-11,SO-10477,Cedar Conditioner 250ml,Haircare,Mumbai,Farhan Qureshi,General trade,1,175.44,175.44
+2026-11-11,SO-10478,Nimbus Hand Wash,Home,Mumbai,Farhan Qureshi,Direct,3,130.02,390.06
+2026-11-11,SO-10479,Palash Day Cream,Skincare,Mumbai,Farhan Qureshi,Modern trade,1,401.57,401.57
+2026-11-11,SO-10480,Palash Day Cream,Skincare,Jaipur,Asha Kulkarni,General trade,7,348.86,2442.02
+2026-11-11,SO-10481,Palash Face Wash,Skincare,Jaipur,Kavya Sharma,General trade,2,221.14,442.28
+2026-11-11,SO-10482,Palash Face Wash,Skincare,Bengaluru,Vikram Rao,Modern trade,1,248.03,248.03
+2026-11-11,SO-10483,Amber Electrolyte Tabs,Wellness,Bengaluru,Vikram Rao,E-commerce,4,300.46,1201.84
+2026-11-11,SO-10484,Cedar Conditioner 250ml,Haircare,Mumbai,Farhan Qureshi,Modern trade,2,200.03,400.06
+2026-11-11,SO-10485,Cedar Shampoo 250ml,Haircare,Hyderabad,Nisha Reddy,E-commerce,4,189.77,759.08
+2026-11-11,SO-10486,Nimbus Surface Spray,Home,Jaipur,Meera Iyer,Direct,2,158.9,317.8
+2026-11-11,SO-10487,Amber Electrolyte Tabs,Wellness,Jaipur,Kavya Sharma,General trade,1,285.31,285.31
+2026-11-11,SO-10488,Cedar Conditioner 250ml,Haircare,Mumbai,Farhan Qureshi,E-commerce,5,198.59,992.95
+2026-11-11,SO-10489,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,E-commerce,8,130.25,1042.0
+2026-11-11,SO-10490,Amber Vitamin C Gummies,Wellness,Mumbai,Farhan Qureshi,General trade,1,422.42,422.42
+2026-11-11,SO-10491,Palash Day Cream,Skincare,Mumbai,Farhan Qureshi,Direct,2,350.94,701.88
+2026-11-11,SO-10492,Palash Face Wash,Skincare,Bengaluru,Vikram Rao,Direct,3,219.17,657.51
+2026-11-11,SO-10493,Nimbus Surface Spray,Home,Pune,Rohit Deshmukh,Modern trade,3,145.2,435.6
+2026-11-12,SO-10494,Nimbus Surface Spray,Home,Pune,Rohit Deshmukh,E-commerce,2,158.27,316.54
+2026-11-12,SO-10495,Palash Day Cream,Skincare,Bengaluru,Vikram Rao,Modern trade,2,352.13,704.26
+2026-11-12,SO-10496,Amber Vitamin C Gummies,Wellness,Pune,Rohit Deshmukh,E-commerce,1,447.51,447.51
+2026-11-12,SO-10497,Cedar Shampoo 250ml,Haircare,Jaipur,Kavya Sharma,General trade,2,181.24,362.48
+2026-11-12,SO-10498,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,General trade,4,199.63,798.52
+2026-11-12,SO-10499,Cedar Shampoo 250ml,Haircare,Hyderabad,Asha Kulkarni,E-commerce,9,188.98,1700.82
+2026-11-12,SO-10500,Palash Face Wash,Skincare,Bengaluru,Arjun Nair,Direct,7,219.18,1534.26
+2026-11-12,SO-10501,Cedar Shampoo 250ml,Haircare,Hyderabad,Nisha Reddy,E-commerce,2,175.53,351.06
+2026-11-12,SO-10502,Palash Face Wash,Skincare,Hyderabad,Nisha Reddy,General trade,1,250.1,250.1
+2026-11-12,SO-10503,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,Modern trade,3,449.08,1347.24
+2026-11-12,SO-10504,Nimbus Surface Spray,Home,Jaipur,Kavya Sharma,General trade,4,158.61,634.44
+2026-11-12,SO-10505,Cedar Conditioner 250ml,Haircare,Pune,Asha Kulkarni,E-commerce,1,174.61,174.61
+2026-11-12,SO-10506,Nimbus Surface Spray,Home,Hyderabad,Nisha Reddy,E-commerce,3,140.88,422.64
+2026-11-12,SO-10507,Palash Day Cream,Skincare,Bengaluru,Nisha Reddy,Direct,3,349.19,1047.57
+2026-11-12,SO-10508,Cedar Conditioner 250ml,Haircare,Hyderabad,Nisha Reddy,Modern trade,5,199.49,997.45
+2026-11-12,SO-10509,Cedar Conditioner 250ml,Haircare,Mumbai,Farhan Qureshi,Modern trade,8,200.03,1600.24
+2026-11-12,SO-10510,Nimbus Surface Spray,Home,Mumbai,Meera Iyer,General trade,2,159.08,318.16
+2026-11-12,SO-10511,Nimbus Hand Wash,Home,Pune,Rohit Deshmukh,General trade,7,119.61,837.27
+2026-11-12,SO-10512,Cedar Conditioner 250ml,Haircare,Pune,Asha Kulkarni,E-commerce,5,187.76,938.8
+2026-11-12,SO-10513,Nimbus Hand Wash,Home,Mumbai,Meera Iyer,E-commerce,4,121.83,487.32
+2026-11-12,SO-10514,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,General trade,1,285.38,285.38
+2026-11-12,SO-10515,Cedar Conditioner 250ml,Haircare,Pune,Kavya Sharma,General trade,2,200.18,400.36
+2026-11-12,SO-10516,Palash Day Cream,Skincare,Bengaluru,Vikram Rao,General trade,3,397.69,1193.07
+2026-11-12,SO-10517,Cedar Shampoo 250ml,Haircare,Pune,Asha Kulkarni,Modern trade,1,178.74,178.74
+2026-11-12,SO-10518,Nimbus Surface Spray,Home,Pune,Rohit Deshmukh,Modern trade,4,157.57,630.28
+2026-11-12,SO-10519,Cedar Shampoo 250ml,Haircare,Bengaluru,Vikram Rao,General trade,2,189.82,379.64
+2026-11-12,SO-10520,Amber Vitamin C Gummies,Wellness,Pune,Rohit Deshmukh,General trade,1,392.42,392.42
+2026-11-12,SO-10521,Palash Day Cream,Skincare,Pune,Asha Kulkarni,E-commerce,3,347.89,1043.67
+2026-11-12,SO-10522,Amber Vitamin C Gummies,Wellness,Mumbai,Farhan Qureshi,General trade,2,398.3,796.6
+2026-11-12,SO-10523,Cedar Shampoo 250ml,Haircare,Jaipur,Kavya Sharma,E-commerce,4,178.03,712.12
+2026-11-12,SO-10524,Nimbus Hand Wash,Home,Pune,Asha Kulkarni,Modern trade,5,118.43,592.15
+2026-11-12,SO-10525,Amber Vitamin C Gummies,Wellness,Pune,Rohit Deshmukh,E-commerce,2,424.14,848.28
+2026-11-12,SO-10526,Palash Day Cream,Skincare,Pune,Asha Kulkarni,Direct,3,400.99,1202.97
+2026-11-12,SO-10527,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,Modern trade,3,183.39,550.17
+2026-11-12,SO-10528,Palash Day Cream,Skincare,Hyderabad,Nisha Reddy,General trade,1,351.01,351.01
+2026-11-12,SO-10529,Palash Face Wash,Skincare,Hyderabad,Nisha Reddy,Modern trade,3,237.87,713.61
+2026-11-12,SO-10530,Nimbus Surface Spray,Home,Hyderabad,Nisha Reddy,Modern trade,5,151.05,755.25
+2026-11-12,SO-10531,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,Modern trade,1,183.3,183.3
+2026-11-13,SO-10532,Amber Vitamin C Gummies,Wellness,Bengaluru,Arjun Nair,Modern trade,2,448.04,896.08
+2026-11-13,SO-10533,Amber Vitamin C Gummies,Wellness,Mumbai,Kavya Sharma,Modern trade,3,450.31,1350.93
+2026-11-13,SO-10534,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,General trade,1,199.78,199.78
+2026-11-13,SO-10535,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,E-commerce,6,285.25,1711.5
+2026-11-13,SO-10536,Nimbus Hand Wash,Home,Pune,Rohit Deshmukh,General trade,5,127.79,638.95
+2026-11-13,SO-10537,Amber Vitamin C Gummies,Wellness,Jaipur,Kavya Sharma,Modern trade,1,393.83,393.83
+2026-11-13,SO-10538,Nimbus Hand Wash,Home,Bengaluru,Arjun Nair,Modern trade,2,113.56,227.12
+2026-11-13,SO-10539,Palash Day Cream,Skincare,Bengaluru,Asha Kulkarni,Modern trade,3,352.67,1058.01
+2026-11-13,SO-10540,Palash Day Cream,Skincare,Bengaluru,Vikram Rao,Modern trade,3,402.13,1206.39
+2026-11-13,SO-10541,Cedar Shampoo 250ml,Haircare,Hyderabad,Arjun Nair,Direct,4,189.4,757.6
+2026-11-13,SO-10542,Nimbus Hand Wash,Home,Bengaluru,Arjun Nair,Modern trade,6,114.19,685.14
+2026-11-13,SO-10543,Cedar Shampoo 250ml,Haircare,Hyderabad,Nisha Reddy,E-commerce,2,187.91,375.82
+2026-11-13,SO-10544,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,Direct,1,396.39,396.39
+2026-11-13,SO-10545,Nimbus Hand Wash,Home,Mumbai,Meera Iyer,General trade,5,129.98,649.9
+2026-11-13,SO-10546,Palash Face Wash,Skincare,Pune,Rohit Deshmukh,General trade,3,236.59,709.77
+2026-11-13,SO-10547,Palash Day Cream,Skincare,Mumbai,Meera Iyer,E-commerce,1,397.58,397.58
+2026-11-13,SO-10548,Nimbus Hand Wash,Home,Pune,Kavya Sharma,Modern trade,4,118.83,475.32
+2026-11-13,SO-10549,Nimbus Hand Wash,Home,Mumbai,Meera Iyer,General trade,6,129.11,774.66
+2026-11-13,SO-10550,Nimbus Hand Wash,Home,Jaipur,Kavya Sharma,E-commerce,3,129.03,387.09
+2026-11-13,SO-10551,Amber Electrolyte Tabs,Wellness,Jaipur,Kavya Sharma,Direct,4,276.47,1105.88
+2026-11-13,SO-10552,Palash Day Cream,Skincare,Jaipur,Kavya Sharma,General trade,3,379.89,1139.67
+2026-11-13,SO-10553,Nimbus Hand Wash,Home,Pune,Rohit Deshmukh,E-commerce,6,113.61,681.66
+2026-11-13,SO-10554,Cedar Shampoo 250ml,Haircare,Pune,Rohit Deshmukh,General trade,3,190.38,571.14
+2026-11-13,SO-10555,Cedar Shampoo 250ml,Haircare,Mumbai,Nisha Reddy,E-commerce,4,188.67,754.68
+2026-11-13,SO-10556,Amber Vitamin C Gummies,Wellness,Mumbai,Farhan Qureshi,General trade,8,394.67,3157.36
+2026-11-13,SO-10557,Palash Face Wash,Skincare,Hyderabad,Nisha Reddy,General trade,1,249.75,249.75
+2026-11-13,SO-10558,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,Modern trade,2,297.22,594.44
+2026-11-13,SO-10559,Nimbus Surface Spray,Home,Pune,Rohit Deshmukh,Modern trade,11,159.81,1757.91
+2026-11-13,SO-10560,Amber Electrolyte Tabs,Wellness,Bengaluru,Vikram Rao,E-commerce,1,298.57,298.57
+2026-11-13,SO-10561,Palash Face Wash,Skincare,Bengaluru,Arjun Nair,General trade,7,219.34,1535.38
+2026-11-13,SO-10562,Amber Vitamin C Gummies,Wellness,Jaipur,Kavya Sharma,Direct,1,452.53,452.53
+2026-11-13,SO-10563,Palash Face Wash,Skincare,Mumbai,Meera Iyer,E-commerce,4,221.3,885.2
+2026-11-14,SO-10564,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,Modern trade,3,176.16,528.48
+2026-11-14,SO-10565,Cedar Shampoo 250ml,Haircare,Jaipur,Kavya Sharma,E-commerce,2,166.74,333.48
+2026-11-14,SO-10566,Nimbus Hand Wash,Home,Mumbai,Meera Iyer,E-commerce,1,122.59,122.59
+2026-11-14,SO-10567,Cedar Shampoo 250ml,Haircare,Pune,Rohit Deshmukh,Direct,1,181.31,181.31
+2026-11-14,SO-10568,Palash Day Cream,Skincare,Pune,Asha Kulkarni,Direct,2,364.69,729.38
+2026-11-14,SO-10569,Cedar Shampoo 250ml,Haircare,Hyderabad,Nisha Reddy,Modern trade,3,189.18,567.54
+2026-11-14,SO-10570,Palash Day Cream,Skincare,Mumbai,Meera Iyer,E-commerce,2,378.43,756.86
+2026-11-14,SO-10571,Palash Day Cream,Skincare,Pune,Asha Kulkarni,Modern trade,1,380.43,380.43
+2026-11-14,SO-10572,Cedar Conditioner 250ml,Haircare,Hyderabad,Asha Kulkarni,Modern trade,6,199.53,1197.18
+2026-11-14,SO-10573,Nimbus Hand Wash,Home,Hyderabad,Kavya Sharma,General trade,6,128.49,770.94
+2026-11-14,SO-10574,Cedar Conditioner 250ml,Haircare,Jaipur,Kavya Sharma,General trade,1,189.68,189.68
+2026-11-14,SO-10575,Amber Vitamin C Gummies,Wellness,Pune,Rohit Deshmukh,Modern trade,4,446.79,1787.16
+2026-11-14,SO-10576,Amber Vitamin C Gummies,Wellness,Pune,Rohit Deshmukh,Direct,1,453.04,453.04
+2026-11-14,SO-10577,Amber Electrolyte Tabs,Wellness,Mumbai,Meera Iyer,General trade,2,273.8,547.6
+2026-11-14,SO-10578,Cedar Shampoo 250ml,Haircare,Hyderabad,Nisha Reddy,General trade,4,166.75,667.0
+2026-11-14,SO-10579,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,Modern trade,2,119.47,238.94
+2026-11-14,SO-10580,Cedar Conditioner 250ml,Haircare,Bengaluru,Arjun Nair,General trade,4,189.83,759.32
+2026-11-14,SO-10581,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,Modern trade,4,150.62,602.48
+2026-11-14,SO-10582,Amber Vitamin C Gummies,Wellness,Bengaluru,Arjun Nair,Direct,3,415.22,1245.66
+2026-11-14,SO-10583,Palash Day Cream,Skincare,Mumbai,Farhan Qureshi,Modern trade,3,401.91,1205.73
+2026-11-14,SO-10584,Nimbus Hand Wash,Home,Mumbai,Farhan Qureshi,E-commerce,9,122.66,1103.94
+2026-11-14,SO-10585,Cedar Shampoo 250ml,Haircare,Bengaluru,Arjun Nair,Modern trade,1,190.5,190.5
+2026-11-14,SO-10586,Palash Day Cream,Skincare,Bengaluru,Arjun Nair,General trade,5,397.47,1987.35
+2026-11-16,SO-10587,Nimbus Hand Wash,Home,Jaipur,Kavya Sharma,E-commerce,5,129.08,645.4
+2026-11-16,SO-10588,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,Direct,5,197.21,986.05
+2026-11-16,SO-10589,Cedar Conditioner 250ml,Haircare,Pune,Farhan Qureshi,E-commerce,1,200.31,200.31
+2026-11-16,SO-10590,Cedar Shampoo 250ml,Haircare,Bengaluru,Vikram Rao,E-commerce,4,188.24,752.96
+2026-11-16,SO-10591,Cedar Shampoo 250ml,Haircare,Mumbai,Meera Iyer,E-commerce,1,188.55,188.55
+2026-11-16,SO-10592,Cedar Shampoo 250ml,Haircare,Pune,Asha Kulkarni,E-commerce,2,189.66,379.32
+2026-11-16,SO-10593,Amber Electrolyte Tabs,Wellness,Mumbai,Meera Iyer,E-commerce,7,297.47,2082.29
+2026-11-16,SO-10594,Palash Face Wash,Skincare,Pune,Rohit Deshmukh,General trade,2,220.27,440.54
+2026-11-16,SO-10595,Nimbus Surface Spray,Home,Hyderabad,Nisha Reddy,E-commerce,6,158.94,953.64
+2026-11-16,SO-10596,Amber Electrolyte Tabs,Wellness,Mumbai,Farhan Qureshi,General trade,6,301.25,1807.5
+2026-11-16,SO-10597,Nimbus Hand Wash,Home,Jaipur,Kavya Sharma,General trade,11,123.26,1355.86
+2026-11-16,SO-10598,Amber Vitamin C Gummies,Wellness,Jaipur,Kavya Sharma,E-commerce,1,444.79,444.79
+2026-11-16,SO-10599,Cedar Conditioner 250ml,Haircare,Bengaluru,Arjun Nair,General trade,6,174.2,1045.2
+2026-11-16,SO-10600,Palash Day Cream,Skincare,Pune,Asha Kulkarni,Modern trade,4,377.09,1508.36
+2026-11-16,SO-10601,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,E-commerce,4,451.46,1805.84
+2026-11-16,SO-10602,Palash Face Wash,Skincare,Mumbai,Meera Iyer,Modern trade,5,217.54,1087.7
+2026-11-16,SO-10603,Amber Vitamin C Gummies,Wellness,Pune,Asha Kulkarni,Direct,3,446.44,1339.32
+2026-11-17,SO-10604,Amber Vitamin C Gummies,Wellness,Jaipur,Kavya Sharma,Modern trade,4,453.27,1813.08
+2026-11-17,SO-10605,Amber Vitamin C Gummies,Wellness,Pune,Asha Kulkarni,Direct,2,447.88,895.76
+2026-11-17,SO-10606,Palash Day Cream,Skincare,Pune,Rohit Deshmukh,Modern trade,4,352.8,1411.2
+2026-11-17,SO-10607,Palash Face Wash,Skincare,Mumbai,Meera Iyer,General trade,3,249.72,749.16
+2026-11-17,SO-10608,Nimbus Hand Wash,Home,Mumbai,Meera Iyer,General trade,1,127.71,127.71
+2026-11-17,SO-10609,Amber Electrolyte Tabs,Wellness,Pune,Rohit Deshmukh,Modern trade,3,299.3,897.9
+2026-11-17,SO-10610,Palash Day Cream,Skincare,Hyderabad,Nisha Reddy,Modern trade,6,400.95,2405.7
+2026-11-17,SO-10611,Amber Electrolyte Tabs,Wellness,Jaipur,Kavya Sharma,Modern trade,3,299.98,899.94
+2026-11-17,SO-10612,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,E-commerce,5,159.99,799.95
+2026-11-17,SO-10613,Nimbus Hand Wash,Home,Bengaluru,Vikram Rao,E-commerce,1,128.0,128.0
+2026-11-17,SO-10614,Palash Day Cream,Skincare,Pune,Rohit Deshmukh,General trade,2,401.26,802.52
+2026-11-17,SO-10615,Amber Electrolyte Tabs,Wellness,Bengaluru,Arjun Nair,E-commerce,1,299.2,299.2
+2026-11-17,SO-10616,Palash Face Wash,Skincare,Pune,Asha Kulkarni,General trade,3,247.02,741.06
+2026-11-17,SO-10617,Nimbus Hand Wash,Home,Mumbai,Farhan Qureshi,E-commerce,8,129.97,1039.76
+2026-11-17,SO-10618,Palash Day Cream,Skincare,Bengaluru,Arjun Nair,Direct,3,379.21,1137.63
+2026-11-17,SO-10619,Nimbus Hand Wash,Home,Mumbai,Meera Iyer,General trade,2,113.46,226.92
+2026-11-17,SO-10620,Cedar Conditioner 250ml,Haircare,Mumbai,Farhan Qureshi,Modern trade,6,187.5,1125.0
+2026-11-17,SO-10621,Nimbus Surface Spray,Home,Hyderabad,Nisha Reddy,Modern trade,2,146.38,292.76
+2026-11-17,SO-10622,Nimbus Surface Spray,Home,Bengaluru,Arjun Nair,Modern trade,3,159.14,477.42
+2026-11-17,SO-10623,Nimbus Hand Wash,Home,Pune,Rohit Deshmukh,Direct,7,123.05,861.35
+2026-11-17,SO-10624,Palash Day Cream,Skincare,Mumbai,Meera Iyer,Direct,2,349.06,698.12
+2026-11-17,SO-10625,Palash Face Wash,Skincare,Hyderabad,Nisha Reddy,Direct,3,249.69,749.07
+2026-11-18,SO-10626,Cedar Shampoo 250ml,Haircare,Mumbai,Meera Iyer,Modern trade,5,165.99,829.95
+2026-11-18,SO-10627,Palash Day Cream,Skincare,Mumbai,Meera Iyer,Modern trade,3,401.39,1204.17
+2026-11-18,SO-10628,Nimbus Surface Spray,Home,Jaipur,Farhan Qureshi,Modern trade,4,160.13,640.52
+2026-11-18,SO-10629,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,E-commerce,2,452.34,904.68
+2026-11-18,SO-10630,Cedar Shampoo 250ml,Haircare,Jaipur,Kavya Sharma,E-commerce,7,190.2,1331.4
+2026-11-18,SO-10631,Palash Face Wash,Skincare,Mumbai,Meera Iyer,E-commerce,2,227.54,455.08
+2026-11-18,SO-10632,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,Direct,2,159.43,318.86
+2026-11-18,SO-10633,Palash Day Cream,Skincare,Mumbai,Rohit Deshmukh,General trade,2,370.28,740.56
+2026-11-18,SO-10634,Palash Day Cream,Skincare,Mumbai,Meera Iyer,General trade,3,354.26,1062.78
+2026-11-18,SO-10635,Amber Electrolyte Tabs,Wellness,Jaipur,Nisha Reddy,General trade,4,298.98,1195.92
+2026-11-18,SO-10636,Cedar Conditioner 250ml,Haircare,Mumbai,Meera Iyer,Modern trade,4,198.03,792.12
+2026-11-18,SO-10637,Nimbus Surface Spray,Home,Bengaluru,Arjun Nair,General trade,6,147.65,885.9
+2026-11-18,SO-10638,Palash Day Cream,Skincare,Mumbai,Farhan Qureshi,E-commerce,4,396.85,1587.4
+2026-11-18,SO-10639,Amber Vitamin C Gummies,Wellness,Pune,Asha Kulkarni,Direct,2,448.07,896.14
+2026-11-18,SO-10640,Nimbus Hand Wash,Home,Jaipur,Kavya Sharma,General trade,8,113.57,908.56
+2026-11-18,SO-10641,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,Modern trade,2,300.03,600.06
+2026-11-18,SO-10642,Cedar Conditioner 250ml,Haircare,Jaipur,Meera Iyer,General trade,3,183.09,549.27
+2026-11-18,SO-10643,Cedar Shampoo 250ml,Haircare,Pune,Asha Kulkarni,General trade,2,174.18,348.36
+2026-11-18,SO-10644,Amber Electrolyte Tabs,Wellness,Pune,Rohit Deshmukh,General trade,3,299.12,897.36
+2026-11-19,SO-10645,Cedar Shampoo 250ml,Haircare,Mumbai,Meera Iyer,Modern trade,2,189.34,378.68
+2026-11-19,SO-10646,Amber Electrolyte Tabs,Wellness,Bengaluru,Rohit Deshmukh,Modern trade,1,274.99,274.99
+2026-11-19,SO-10647,Nimbus Surface Spray,Home,Jaipur,Kavya Sharma,Modern trade,5,147.18,735.9
+2026-11-19,SO-10648,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,Modern trade,3,410.51,1231.53
+2026-11-19,SO-10649,Nimbus Surface Spray,Home,Jaipur,Rohit Deshmukh,Direct,9,160.29,1442.61
+2026-11-19,SO-10650,Cedar Shampoo 250ml,Haircare,Pune,Farhan Qureshi,Modern trade,1,174.26,174.26
+2026-11-19,SO-10651,Amber Electrolyte Tabs,Wellness,Pune,Asha Kulkarni,E-commerce,5,275.77,1378.85
+2026-11-19,SO-10652,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,Modern trade,6,123.53,741.18
+2026-11-19,SO-10653,Cedar Shampoo 250ml,Haircare,Hyderabad,Asha Kulkarni,General trade,1,179.33,179.33
+2026-11-19,SO-10654,Nimbus Surface Spray,Home,Jaipur,Kavya Sharma,Modern trade,3,158.4,475.2
+2026-11-19,SO-10655,Amber Electrolyte Tabs,Wellness,Jaipur,Kavya Sharma,E-commerce,1,298.78,298.78
+2026-11-19,SO-10656,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,E-commerce,2,187.32,374.64
+2026-11-19,SO-10657,Palash Face Wash,Skincare,Jaipur,Kavya Sharma,Modern trade,3,250.77,752.31
+2026-11-19,SO-10658,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,Modern trade,5,139.19,695.95
+2026-11-19,SO-10659,Palash Day Cream,Skincare,Pune,Asha Kulkarni,Modern trade,4,368.66,1474.64
+2026-11-19,SO-10660,Cedar Conditioner 250ml,Haircare,Bengaluru,Arjun Nair,E-commerce,3,198.09,594.27
+2026-11-19,SO-10661,Cedar Conditioner 250ml,Haircare,Bengaluru,Vikram Rao,General trade,5,187.91,939.55
+2026-11-19,SO-10662,Nimbus Surface Spray,Home,Bengaluru,Kavya Sharma,Modern trade,4,159.66,638.64
+2026-11-19,SO-10663,Nimbus Hand Wash,Home,Pune,Asha Kulkarni,Modern trade,5,113.63,568.15
+2026-11-19,SO-10664,Palash Face Wash,Skincare,Mumbai,Farhan Qureshi,General trade,2,218.15,436.3
+2026-11-19,SO-10665,Nimbus Hand Wash,Home,Mumbai,Meera Iyer,General trade,2,117.51,235.02
+2026-11-19,SO-10666,Amber Vitamin C Gummies,Wellness,Jaipur,Kavya Sharma,E-commerce,4,451.09,1804.36
+2026-11-19,SO-10667,Nimbus Surface Spray,Home,Pune,Rohit Deshmukh,Modern trade,2,146.59,293.18
+2026-11-19,SO-10668,Palash Face Wash,Skincare,Pune,Rohit Deshmukh,General trade,1,248.48,248.48
+2026-11-19,SO-10669,Nimbus Hand Wash,Home,Mumbai,Farhan Qureshi,General trade,1,128.28,128.28
+2026-11-19,SO-10670,Cedar Shampoo 250ml,Haircare,Pune,Asha Kulkarni,Modern trade,1,178.53,178.53
+2026-11-19,SO-10671,Palash Face Wash,Skincare,Mumbai,Meera Iyer,Modern trade,3,217.48,652.44
+2026-11-19,SO-10672,Cedar Conditioner 250ml,Haircare,Hyderabad,Nisha Reddy,E-commerce,8,184.44,1475.52
+2026-11-19,SO-10673,Amber Vitamin C Gummies,Wellness,Bengaluru,Arjun Nair,General trade,4,411.79,1647.16
+2026-11-19,SO-10674,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,Modern trade,1,445.88,445.88
+2026-11-19,SO-10675,Palash Face Wash,Skincare,Pune,Meera Iyer,Modern trade,2,248.66,497.32
+2026-11-20,SO-10676,Cedar Conditioner 250ml,Haircare,Jaipur,Kavya Sharma,General trade,8,183.65,1469.2
+2026-11-20,SO-10677,Amber Vitamin C Gummies,Wellness,Jaipur,Kavya Sharma,General trade,3,452.31,1356.93
+2026-11-20,SO-10678,Nimbus Hand Wash,Home,Pune,Asha Kulkarni,General trade,11,128.13,1409.43
+2026-11-20,SO-10679,Cedar Shampoo 250ml,Haircare,Pune,Vikram Rao,Modern trade,1,165.61,165.61
+2026-11-20,SO-10680,Amber Electrolyte Tabs,Wellness,Bengaluru,Vikram Rao,General trade,1,301.25,301.25
+2026-11-20,SO-10681,Palash Day Cream,Skincare,Mumbai,Farhan Qureshi,General trade,2,351.73,703.46
+2026-11-20,SO-10682,Cedar Conditioner 250ml,Haircare,Bengaluru,Vikram Rao,Modern trade,3,197.97,593.91
+2026-11-20,SO-10683,Amber Electrolyte Tabs,Wellness,Bengaluru,Arjun Nair,Modern trade,1,277.72,277.72
+2026-11-20,SO-10684,Amber Electrolyte Tabs,Wellness,Mumbai,Farhan Qureshi,Modern trade,2,262.03,524.06
+2026-11-20,SO-10685,Cedar Conditioner 250ml,Haircare,Bengaluru,Arjun Nair,Modern trade,4,200.4,801.6
+2026-11-20,SO-10686,Palash Day Cream,Skincare,Bengaluru,Arjun Nair,General trade,2,365.66,731.32
+2026-11-20,SO-10687,Palash Face Wash,Skincare,Bengaluru,Arjun Nair,General trade,3,218.82,656.46
+2026-11-20,SO-10688,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,Modern trade,3,147.01,441.03
+2026-11-20,SO-10689,Nimbus Surface Spray,Home,Mumbai,Meera Iyer,General trade,6,158.09,948.54
+2026-11-20,SO-10690,Nimbus Surface Spray,Home,Pune,Asha Kulkarni,Direct,4,146.44,585.76
+2026-11-20,SO-10691,Nimbus Hand Wash,Home,Bengaluru,Vikram Rao,E-commerce,3,119.58,358.74
+2026-11-20,SO-10692,Nimbus Hand Wash,Home,Pune,Rohit Deshmukh,General trade,5,129.76,648.8
+2026-11-20,SO-10693,Palash Face Wash,Skincare,Pune,Rohit Deshmukh,Direct,1,218.59,218.59
+2026-11-20,SO-10694,Nimbus Surface Spray,Home,Mumbai,Farhan Qureshi,General trade,14,158.29,2216.06
+2026-11-20,SO-10695,Palash Face Wash,Skincare,Hyderabad,Nisha Reddy,General trade,3,247.53,742.59
+2026-11-20,SO-10696,Amber Electrolyte Tabs,Wellness,Pune,Rohit Deshmukh,Modern trade,8,275.78,2206.24
+2026-11-20,SO-10697,Nimbus Hand Wash,Home,Mumbai,Farhan Qureshi,E-commerce,4,128.58,514.32
+2026-11-20,SO-10698,Cedar Conditioner 250ml,Haircare,Bengaluru,Vikram Rao,E-commerce,2,198.74,397.48
+2026-11-20,SO-10699,Amber Electrolyte Tabs,Wellness,Bengaluru,Arjun Nair,E-commerce,1,300.54,300.54
+2026-11-20,SO-10700,Palash Face Wash,Skincare,Pune,Rohit Deshmukh,Modern trade,4,247.18,988.72
+2026-11-21,SO-10701,Cedar Shampoo 250ml,Haircare,Bengaluru,Arjun Nair,Direct,1,164.94,164.94
+2026-11-21,SO-10702,Amber Vitamin C Gummies,Wellness,Hyderabad,Nisha Reddy,Modern trade,5,449.52,2247.6
+2026-11-21,SO-10703,Cedar Shampoo 250ml,Haircare,Pune,Rohit Deshmukh,E-commerce,2,178.72,357.44
+2026-11-21,SO-10704,Nimbus Surface Spray,Home,Mumbai,Meera Iyer,Modern trade,3,159.42,478.26
+2026-11-21,SO-10705,Palash Face Wash,Skincare,Pune,Asha Kulkarni,Modern trade,4,235.87,943.48
+2026-11-21,SO-10706,Amber Electrolyte Tabs,Wellness,Pune,Rohit Deshmukh,Modern trade,3,299.69,899.07
+2026-11-21,SO-10707,Nimbus Surface Spray,Home,Jaipur,Kavya Sharma,Direct,6,139.5,837.0
+2026-11-21,SO-10708,Palash Day Cream,Skincare,Bengaluru,Arjun Nair,E-commerce,5,399.57,1997.85
+2026-11-21,SO-10709,Palash Day Cream,Skincare,Jaipur,Kavya Sharma,Direct,2,398.87,797.74
+2026-11-21,SO-10710,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,Modern trade,3,299.35,898.05
+2026-11-21,SO-10711,Nimbus Surface Spray,Home,Hyderabad,Nisha Reddy,E-commerce,3,151.23,453.69
+2026-11-21,SO-10712,Palash Face Wash,Skincare,Mumbai,Farhan Qureshi,General trade,5,248.7,1243.5
+2026-11-21,SO-10713,Nimbus Hand Wash,Home,Bengaluru,Vikram Rao,General trade,9,119.54,1075.86
+2026-11-21,SO-10714,Palash Face Wash,Skincare,Pune,Rohit Deshmukh,E-commerce,2,218.39,436.78
+2026-11-21,SO-10715,Amber Electrolyte Tabs,Wellness,Jaipur,Meera Iyer,Modern trade,7,274.13,1918.91
+2026-11-21,SO-10716,Amber Electrolyte Tabs,Wellness,Bengaluru,Vikram Rao,E-commerce,2,275.22,550.44
+2026-11-21,SO-10717,Amber Vitamin C Gummies,Wellness,Pune,Asha Kulkarni,E-commerce,4,393.02,1572.08
+2026-11-21,SO-10718,Palash Day Cream,Skincare,Bengaluru,Vikram Rao,Modern trade,1,376.33,376.33
+2026-11-21,SO-10719,Amber Electrolyte Tabs,Wellness,Mumbai,Farhan Qureshi,General trade,8,265.07,2120.56
+2026-11-23,SO-10720,Amber Electrolyte Tabs,Wellness,Jaipur,Kavya Sharma,General trade,3,261.88,785.64
+2026-11-23,SO-10721,Nimbus Surface Spray,Home,Bengaluru,Arjun Nair,Direct,7,146.42,1024.94
+2026-11-23,SO-10722,Amber Electrolyte Tabs,Wellness,Bengaluru,Vikram Rao,E-commerce,3,298.59,895.77
+2026-11-23,SO-10723,Cedar Conditioner 250ml,Haircare,Mumbai,Farhan Qureshi,General trade,3,190.17,570.51
+2026-11-23,SO-10724,Nimbus Hand Wash,Home,Bengaluru,Vikram Rao,Modern trade,4,118.2,472.8
+2026-11-23,SO-10725,Amber Electrolyte Tabs,Wellness,Bengaluru,Vikram Rao,General trade,2,297.28,594.56
+2026-11-23,SO-10726,Amber Vitamin C Gummies,Wellness,Mumbai,Farhan Qureshi,General trade,1,415.04,415.04
+2026-11-23,SO-10727,Cedar Conditioner 250ml,Haircare,Bengaluru,Vikram Rao,General trade,4,175.12,700.48
+2026-11-23,SO-10728,Amber Vitamin C Gummies,Wellness,Pune,Asha Kulkarni,Modern trade,2,449.22,898.44
+2026-11-23,SO-10729,Amber Vitamin C Gummies,Wellness,Mumbai,Meera Iyer,Modern trade,6,446.61,2679.66
+2026-11-23,SO-10730,Palash Face Wash,Skincare,Bengaluru,Arjun Nair,General trade,5,230.87,1154.35
+2026-11-23,SO-10731,Cedar Conditioner 250ml,Haircare,Jaipur,Kavya Sharma,E-commerce,2,198.48,396.96
+2026-11-23,SO-10732,Palash Face Wash,Skincare,Jaipur,Farhan Qureshi,Modern trade,1,250.25,250.25
+2026-11-23,SO-10733,Amber Vitamin C Gummies,Wellness,Mumbai,Meera Iyer,Direct,3,444.6,1333.8
+2026-11-23,SO-10734,Palash Face Wash,Skincare,Hyderabad,Rohit Deshmukh,E-commerce,5,248.73,1243.65
+2026-11-23,SO-10735,Cedar Shampoo 250ml,Haircare,Pune,Rohit Deshmukh,Modern trade,2,189.8,379.6
+2026-11-24,SO-10736,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,E-commerce,2,448.37,896.74
+2026-11-24,SO-10737,Palash Face Wash,Skincare,Hyderabad,Nisha Reddy,Direct,4,234.86,939.44
+2026-11-24,SO-10738,Nimbus Hand Wash,Home,Mumbai,Meera Iyer,General trade,4,129.19,516.76
+2026-11-24,SO-10739,Cedar Conditioner 250ml,Haircare,Jaipur,Kavya Sharma,Modern trade,3,200.3,600.9
+2026-11-24,SO-10740,Palash Face Wash,Skincare,Pune,Kavya Sharma,General trade,9,230.91,2078.19
+2026-11-24,SO-10741,Nimbus Surface Spray,Home,Hyderabad,Nisha Reddy,Modern trade,5,158.44,792.2
+2026-11-24,SO-10742,Nimbus Surface Spray,Home,Pune,Rohit Deshmukh,E-commerce,4,149.68,598.72
+2026-11-24,SO-10743,Amber Vitamin C Gummies,Wellness,Hyderabad,Kavya Sharma,Modern trade,2,392.29,784.58
+2026-11-24,SO-10744,Cedar Shampoo 250ml,Haircare,Hyderabad,Nisha Reddy,E-commerce,2,172.66,345.32
+2026-11-24,SO-10745,Palash Day Cream,Skincare,Mumbai,Kavya Sharma,E-commerce,2,399.57,799.14
+2026-11-24,SO-10746,Nimbus Hand Wash,Home,Jaipur,Kavya Sharma,General trade,2,129.21,258.42
+2026-11-24,SO-10747,Amber Vitamin C Gummies,Wellness,Mumbai,Meera Iyer,General trade,1,415.03,415.03
+2026-11-24,SO-10748,Cedar Shampoo 250ml,Haircare,Bengaluru,Vikram Rao,E-commerce,1,187.73,187.73
+2026-11-24,SO-10749,Palash Day Cream,Skincare,Bengaluru,Vikram Rao,E-commerce,1,400.57,400.57
+2026-11-24,SO-10750,Nimbus Surface Spray,Home,Mumbai,Meera Iyer,General trade,7,138.87,972.09
+2026-11-24,SO-10751,Amber Vitamin C Gummies,Wellness,Mumbai,Farhan Qureshi,General trade,1,425.71,425.71
+2026-11-24,SO-10752,Amber Vitamin C Gummies,Wellness,Hyderabad,Nisha Reddy,E-commerce,10,393.23,3932.3
+2026-11-24,SO-10753,Palash Face Wash,Skincare,Bengaluru,Vikram Rao,E-commerce,1,234.92,234.92
+2026-11-24,SO-10754,Palash Face Wash,Skincare,Mumbai,Nisha Reddy,E-commerce,1,234.5,234.5
+2026-11-24,SO-10755,Amber Vitamin C Gummies,Wellness,Pune,Asha Kulkarni,Direct,4,430.73,1722.92
+2026-11-24,SO-10756,Cedar Shampoo 250ml,Haircare,Bengaluru,Arjun Nair,E-commerce,2,187.18,374.36
+2026-11-24,SO-10757,Palash Face Wash,Skincare,Bengaluru,Vikram Rao,E-commerce,2,229.8,459.6
+2026-11-24,SO-10758,Amber Electrolyte Tabs,Wellness,Bengaluru,Vikram Rao,E-commerce,1,300.96,300.96
+2026-11-24,SO-10759,Cedar Conditioner 250ml,Haircare,Bengaluru,Farhan Qureshi,General trade,3,199.13,597.39
+2026-11-24,SO-10760,Cedar Shampoo 250ml,Haircare,Bengaluru,Arjun Nair,General trade,3,164.71,494.13
+2026-11-25,SO-10761,Nimbus Surface Spray,Home,Hyderabad,Arjun Nair,E-commerce,2,145.77,291.54
+2026-11-25,SO-10762,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,E-commerce,5,198.83,994.15
+2026-11-25,SO-10763,Palash Face Wash,Skincare,Bengaluru,Arjun Nair,General trade,1,250.69,250.69
+2026-11-25,SO-10764,Cedar Conditioner 250ml,Haircare,Mumbai,Meera Iyer,E-commerce,2,189.95,379.9
+2026-11-25,SO-10765,Cedar Conditioner 250ml,Haircare,Hyderabad,Nisha Reddy,E-commerce,2,187.63,375.26
+2026-11-25,SO-10766,Cedar Shampoo 250ml,Haircare,Bengaluru,Vikram Rao,Modern trade,1,189.25,189.25
+2026-11-25,SO-10767,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,E-commerce,3,197.08,591.24
+2026-11-25,SO-10768,Cedar Conditioner 250ml,Haircare,Bengaluru,Vikram Rao,E-commerce,8,200.09,1600.72
+2026-11-25,SO-10769,Nimbus Hand Wash,Home,Mumbai,Meera Iyer,E-commerce,16,129.97,2079.52
+2026-11-25,SO-10770,Cedar Conditioner 250ml,Haircare,Bengaluru,Vikram Rao,Modern trade,3,199.11,597.33
+2026-11-25,SO-10771,Nimbus Surface Spray,Home,Hyderabad,Asha Kulkarni,General trade,3,158.47,475.41
+2026-11-25,SO-10772,Cedar Conditioner 250ml,Haircare,Hyderabad,Nisha Reddy,General trade,2,197.12,394.24
+2026-11-25,SO-10773,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,Modern trade,7,113.41,793.87
+2026-11-25,SO-10774,Palash Face Wash,Skincare,Pune,Asha Kulkarni,Modern trade,1,236.23,236.23
+2026-11-25,SO-10775,Nimbus Surface Spray,Home,Pune,Asha Kulkarni,Modern trade,5,141.23,706.15
+2026-11-25,SO-10776,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,General trade,6,296.92,1781.52
+2026-11-25,SO-10777,Palash Day Cream,Skincare,Pune,Asha Kulkarni,E-commerce,1,369.76,369.76
+2026-11-25,SO-10778,Cedar Shampoo 250ml,Haircare,Jaipur,Kavya Sharma,Direct,2,190.08,380.16
+2026-11-25,SO-10779,Palash Face Wash,Skincare,Mumbai,Farhan Qureshi,Modern trade,5,217.98,1089.9
+2026-11-25,SO-10780,Palash Day Cream,Skincare,Bengaluru,Arjun Nair,General trade,2,397.75,795.5
+2026-11-26,SO-10781,Nimbus Hand Wash,Home,Hyderabad,Meera Iyer,Modern trade,5,128.91,644.55
+2026-11-26,SO-10782,Amber Vitamin C Gummies,Wellness,Pune,Asha Kulkarni,E-commerce,2,445.83,891.66
+2026-11-26,SO-10783,Cedar Conditioner 250ml,Haircare,Hyderabad,Arjun Nair,Modern trade,2,198.09,396.18
+2026-11-26,SO-10784,Amber Vitamin C Gummies,Wellness,Bengaluru,Arjun Nair,E-commerce,2,395.89,791.78
+2026-11-26,SO-10785,Cedar Shampoo 250ml,Haircare,Jaipur,Kavya Sharma,General trade,4,174.52,698.08
+2026-11-26,SO-10786,Nimbus Hand Wash,Home,Bengaluru,Arjun Nair,Direct,6,129.03,774.18
+2026-11-26,SO-10787,Amber Electrolyte Tabs,Wellness,Bengaluru,Vikram Rao,Modern trade,2,296.13,592.26
+2026-11-26,SO-10788,Palash Day Cream,Skincare,Mumbai,Asha Kulkarni,E-commerce,13,401.27,5216.51
+2026-11-26,SO-10789,Nimbus Hand Wash,Home,Bengaluru,Arjun Nair,E-commerce,4,118.69,474.76
+2026-11-26,SO-10790,Cedar Shampoo 250ml,Haircare,Pune,Asha Kulkarni,E-commerce,1,189.88,189.88
+2026-11-26,SO-10791,Cedar Shampoo 250ml,Haircare,Bengaluru,Arjun Nair,Modern trade,5,175.12,875.6
+2026-11-26,SO-10792,Palash Day Cream,Skincare,Bengaluru,Arjun Nair,E-commerce,5,402.55,2012.75
+2026-11-26,SO-10793,Nimbus Surface Spray,Home,Pune,Asha Kulkarni,Direct,3,139.9,419.7
+2026-11-26,SO-10794,Amber Vitamin C Gummies,Wellness,Pune,Rohit Deshmukh,General trade,10,452.41,4524.1
+2026-11-26,SO-10795,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,General trade,2,263.56,527.12
+2026-11-26,SO-10796,Amber Vitamin C Gummies,Wellness,Hyderabad,Kavya Sharma,Direct,2,393.46,786.92
+2026-11-26,SO-10797,Palash Face Wash,Skincare,Jaipur,Kavya Sharma,Direct,2,248.28,496.56
+2026-11-26,SO-10798,Palash Face Wash,Skincare,Pune,Rohit Deshmukh,Modern trade,5,230.95,1154.75
+2026-11-26,SO-10799,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,Modern trade,3,129.11,387.33
+2026-11-26,SO-10800,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,E-commerce,2,200.54,401.08
+2026-11-26,SO-10801,Amber Vitamin C Gummies,Wellness,Pune,Asha Kulkarni,General trade,3,396.75,1190.25
+2026-11-26,SO-10802,Amber Vitamin C Gummies,Wellness,Mumbai,Asha Kulkarni,General trade,5,450.24,2251.2
+2026-11-26,SO-10803,Nimbus Hand Wash,Home,Hyderabad,Nisha Reddy,General trade,4,128.12,512.48
+2026-11-26,SO-10804,Amber Vitamin C Gummies,Wellness,Hyderabad,Nisha Reddy,Direct,7,447.46,3132.22
+2026-11-27,SO-10805,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,Direct,1,296.01,296.01
+2026-11-27,SO-10806,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,Modern trade,2,395.84,791.68
+2026-11-27,SO-10807,Amber Vitamin C Gummies,Wellness,Mumbai,Farhan Qureshi,General trade,1,409.61,409.61
+2026-11-27,SO-10808,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,General trade,2,200.75,401.5
+2026-11-27,SO-10809,Cedar Conditioner 250ml,Haircare,Bengaluru,Arjun Nair,General trade,2,200.31,400.62
+2026-11-27,SO-10810,Cedar Shampoo 250ml,Haircare,Bengaluru,Vikram Rao,General trade,5,165.81,829.05
+2026-11-27,SO-10811,Palash Day Cream,Skincare,Jaipur,Kavya Sharma,Modern trade,2,402.31,804.62
+2026-11-27,SO-10812,Palash Day Cream,Skincare,Hyderabad,Nisha Reddy,General trade,1,396.07,396.07
+2026-11-27,SO-10813,Nimbus Surface Spray,Home,Pune,Vikram Rao,Modern trade,6,139.93,839.58
+2026-11-27,SO-10814,Palash Day Cream,Skincare,Pune,Asha Kulkarni,E-commerce,2,402.27,804.54
+2026-11-27,SO-10815,Palash Face Wash,Skincare,Pune,Asha Kulkarni,Modern trade,4,218.68,874.72
+2026-11-27,SO-10816,Cedar Shampoo 250ml,Haircare,Jaipur,Kavya Sharma,Modern trade,1,164.9,164.9
+2026-11-27,SO-10817,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,General trade,3,197.06,591.18
+2026-11-27,SO-10818,Nimbus Surface Spray,Home,Bengaluru,Arjun Nair,E-commerce,7,151.02,1057.14
+2026-11-27,SO-10819,Nimbus Hand Wash,Home,Bengaluru,Vikram Rao,E-commerce,5,112.54,562.7
+2026-11-27,SO-10820,Cedar Shampoo 250ml,Haircare,Pune,Rohit Deshmukh,General trade,4,174.0,696.0
+2026-11-27,SO-10821,Amber Vitamin C Gummies,Wellness,Pune,Rohit Deshmukh,General trade,4,397.81,1591.24
+2026-11-27,SO-10822,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,Modern trade,5,448.69,2243.45
+2026-11-27,SO-10823,Amber Vitamin C Gummies,Wellness,Bengaluru,Meera Iyer,Direct,2,445.94,891.88
+2026-11-27,SO-10824,Nimbus Surface Spray,Home,Jaipur,Kavya Sharma,Modern trade,7,149.83,1048.81
+2026-11-27,SO-10825,Cedar Conditioner 250ml,Haircare,Bengaluru,Vikram Rao,General trade,2,197.62,395.24
+2026-11-28,SO-10826,Amber Vitamin C Gummies,Wellness,Pune,Rohit Deshmukh,General trade,2,424.15,848.3
+2026-11-28,SO-10827,Cedar Conditioner 250ml,Haircare,Pune,Rohit Deshmukh,E-commerce,1,197.9,197.9
+2026-11-28,SO-10828,Amber Electrolyte Tabs,Wellness,Mumbai,Arjun Nair,General trade,1,300.14,300.14
+2026-11-28,SO-10829,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,Modern trade,5,158.89,794.45
+2026-11-28,SO-10830,Cedar Conditioner 250ml,Haircare,Hyderabad,Meera Iyer,Modern trade,3,200.89,602.67
+2026-11-28,SO-10831,Amber Electrolyte Tabs,Wellness,Jaipur,Kavya Sharma,General trade,4,275.15,1100.6
+2026-11-28,SO-10832,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,E-commerce,11,140.79,1548.69
+2026-11-28,SO-10833,Nimbus Surface Spray,Home,Mumbai,Vikram Rao,Modern trade,12,160.24,1922.88
+2026-11-28,SO-10834,Cedar Conditioner 250ml,Haircare,Bengaluru,Farhan Qureshi,Direct,2,174.68,349.36
+2026-11-28,SO-10835,Amber Vitamin C Gummies,Wellness,Hyderabad,Nisha Reddy,General trade,4,447.76,1791.04
+2026-11-28,SO-10836,Amber Electrolyte Tabs,Wellness,Pune,Meera Iyer,Modern trade,4,275.69,1102.76
+2026-11-28,SO-10837,Palash Face Wash,Skincare,Jaipur,Kavya Sharma,E-commerce,14,217.68,3047.52
+2026-11-28,SO-10838,Amber Vitamin C Gummies,Wellness,Pune,Rohit Deshmukh,General trade,2,414.09,828.18
+2026-11-28,SO-10839,Nimbus Hand Wash,Home,Mumbai,Farhan Qureshi,Direct,7,129.44,906.08
+2026-11-28,SO-10840,Palash Face Wash,Skincare,Mumbai,Meera Iyer,E-commerce,2,247.63,495.26
+2026-11-28,SO-10841,Amber Vitamin C Gummies,Wellness,Jaipur,Kavya Sharma,Modern trade,3,450.04,1350.12
+2026-11-28,SO-10842,Amber Vitamin C Gummies,Wellness,Hyderabad,Nisha Reddy,General trade,1,446.18,446.18
+2026-11-28,SO-10843,Amber Electrolyte Tabs,Wellness,Pune,Rohit Deshmukh,Modern trade,15,301.85,4527.75
+2026-11-28,SO-10844,Nimbus Surface Spray,Home,Mumbai,Farhan Qureshi,Modern trade,8,146.59,1172.72
+2026-11-30,SO-10845,Amber Vitamin C Gummies,Wellness,Pune,Rohit Deshmukh,Modern trade,5,416.93,2084.65
+2026-11-30,SO-10846,Cedar Shampoo 250ml,Haircare,Mumbai,Meera Iyer,Direct,4,174.94,699.76
+2026-11-30,SO-10847,Cedar Conditioner 250ml,Haircare,Pune,Asha Kulkarni,E-commerce,1,189.21,189.21
+2026-11-30,SO-10848,Palash Day Cream,Skincare,Pune,Nisha Reddy,E-commerce,9,401.88,3616.92
+2026-11-30,SO-10849,Palash Day Cream,Skincare,Mumbai,Meera Iyer,E-commerce,3,395.64,1186.92
+2026-11-30,SO-10850,Nimbus Hand Wash,Home,Mumbai,Farhan Qureshi,E-commerce,5,122.86,614.3
+2026-11-30,SO-10851,Nimbus Hand Wash,Home,Pune,Asha Kulkarni,General trade,4,114.11,456.44
+2026-11-30,SO-10852,Palash Day Cream,Skincare,Jaipur,Kavya Sharma,Modern trade,1,351.79,351.79
+2026-11-30,SO-10853,Amber Electrolyte Tabs,Wellness,Jaipur,Kavya Sharma,General trade,1,301.28,301.28
+2026-11-30,SO-10854,Cedar Conditioner 250ml,Haircare,Mumbai,Farhan Qureshi,General trade,4,199.5,798.0
+2026-11-30,SO-10855,Amber Vitamin C Gummies,Wellness,Pune,Asha Kulkarni,General trade,3,449.85,1349.55
+2026-11-30,SO-10856,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,Direct,3,150.86,452.58
+2026-11-30,SO-10857,Palash Face Wash,Skincare,Bengaluru,Arjun Nair,Modern trade,3,235.74,707.22
+2026-11-30,SO-10858,Amber Electrolyte Tabs,Wellness,Mumbai,Kavya Sharma,Modern trade,1,300.58,300.58
+2026-11-30,SO-10859,Palash Face Wash,Skincare,Hyderabad,Nisha Reddy,General trade,7,218.84,1531.88
+2026-11-30,SO-10860,Cedar Conditioner 250ml,Haircare,Hyderabad,Nisha Reddy,Direct,1,200.37,200.37
+2026-11-30,SO-10861,Nimbus Hand Wash,Home,Pune,Meera Iyer,General trade,5,128.83,644.15
+2026-11-30,SO-10862,Palash Day Cream,Skincare,Hyderabad,Nisha Reddy,Modern trade,2,381.61,763.22
+2026-11-30,SO-10863,Cedar Shampoo 250ml,Haircare,Mumbai,Farhan Qureshi,General trade,1,180.21,180.21
+2026-11-30,SO-10864,Amber Electrolyte Tabs,Wellness,Jaipur,Kavya Sharma,E-commerce,2,277.78,555.56
+2026-11-30,SO-10865,Nimbus Hand Wash,Home,Jaipur,Asha Kulkarni,General trade,7,127.91,895.37
+2026-11-30,SO-10866,Amber Vitamin C Gummies,Wellness,Pune,Asha Kulkarni,E-commerce,1,453.08,453.08
+2026-12-01,SO-10867,Nimbus Surface Spray,Home,Pune,Asha Kulkarni,Modern trade,2,159.84,319.68
+2026-12-01,SO-10868,Nimbus Hand Wash,Home,Pune,Asha Kulkarni,General trade,7,129.26,904.82
+2026-12-01,SO-10869,Cedar Conditioner 250ml,Haircare,Mumbai,Meera Iyer,Direct,1,188.53,188.53
+2026-12-01,SO-10870,Amber Vitamin C Gummies,Wellness,Jaipur,Arjun Nair,E-commerce,2,409.62,819.24
+2026-12-01,SO-10871,Nimbus Surface Spray,Home,Pune,Asha Kulkarni,General trade,7,158.79,1111.53
+2026-12-01,SO-10872,Palash Day Cream,Skincare,Mumbai,Meera Iyer,General trade,1,381.8,381.8
+2026-12-01,SO-10873,Palash Face Wash,Skincare,Jaipur,Kavya Sharma,Modern trade,3,249.27,747.81
+2026-12-01,SO-10874,Cedar Conditioner 250ml,Haircare,Mumbai,Farhan Qureshi,General trade,4,197.89,791.56
+2026-12-01,SO-10875,Amber Electrolyte Tabs,Wellness,Bengaluru,Arjun Nair,General trade,5,296.89,1484.45
+2026-12-01,SO-10876,Nimbus Surface Spray,Home,Pune,Rohit Deshmukh,E-commerce,4,138.57,554.28
+2026-12-01,SO-10877,Cedar Shampoo 250ml,Haircare,Jaipur,Meera Iyer,E-commerce,3,167.57,502.71
+2026-12-01,SO-10878,Cedar Conditioner 250ml,Haircare,Hyderabad,Nisha Reddy,Direct,4,182.28,729.12
+2026-12-01,SO-10879,Cedar Conditioner 250ml,Haircare,Bengaluru,Arjun Nair,Modern trade,9,181.41,1632.69
+2026-12-01,SO-10880,Palash Face Wash,Skincare,Mumbai,Farhan Qureshi,General trade,1,230.82,230.82
+2026-12-01,SO-10881,Palash Day Cream,Skincare,Mumbai,Meera Iyer,General trade,1,399.93,399.93
+2026-12-01,SO-10882,Palash Day Cream,Skincare,Mumbai,Rohit Deshmukh,General trade,2,397.93,795.86
+2026-12-01,SO-10883,Nimbus Hand Wash,Home,Bengaluru,Arjun Nair,E-commerce,5,129.39,646.95
+2026-12-01,SO-10884,Cedar Conditioner 250ml,Haircare,Jaipur,Kavya Sharma,General trade,1,198.07,198.07
+2026-12-01,SO-10885,Amber Electrolyte Tabs,Wellness,Mumbai,Farhan Qureshi,General trade,5,276.01,1380.05
+2026-12-02,SO-10886,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,General trade,2,450.94,901.88
+2026-12-02,SO-10887,Nimbus Hand Wash,Home,Pune,Rohit Deshmukh,E-commerce,8,128.0,1024.0
+2026-12-02,SO-10888,Palash Day Cream,Skincare,Mumbai,Meera Iyer,General trade,1,382.57,382.57
+2026-12-02,SO-10889,Cedar Shampoo 250ml,Haircare,Jaipur,Nisha Reddy,General trade,6,179.4,1076.4
+2026-12-02,SO-10890,Palash Face Wash,Skincare,Mumbai,Meera Iyer,General trade,4,230.14,920.56
+2026-12-02,SO-10891,Amber Electrolyte Tabs,Wellness,Mumbai,Farhan Qureshi,General trade,2,301.05,602.1
+2026-12-02,SO-10892,Amber Vitamin C Gummies,Wellness,Pune,Farhan Qureshi,General trade,2,394.23,788.46
+2026-12-02,SO-10893,Cedar Conditioner 250ml,Haircare,Mumbai,Meera Iyer,General trade,2,197.34,394.68
+2026-12-02,SO-10894,Cedar Shampoo 250ml,Haircare,Jaipur,Kavya Sharma,Modern trade,1,187.81,187.81
+2026-12-02,SO-10895,Cedar Shampoo 250ml,Haircare,Mumbai,Farhan Qureshi,E-commerce,1,190.0,190.0
+2026-12-02,SO-10896,Palash Day Cream,Skincare,Mumbai,Farhan Qureshi,General trade,2,353.14,706.28
+2026-12-02,SO-10897,Amber Electrolyte Tabs,Wellness,Jaipur,Kavya Sharma,General trade,3,283.99,851.97
+2026-12-02,SO-10898,Palash Face Wash,Skincare,Hyderabad,Meera Iyer,General trade,1,249.08,249.08
+2026-12-02,SO-10899,Cedar Conditioner 250ml,Haircare,Pune,Asha Kulkarni,General trade,2,183.8,367.6
+2026-12-02,SO-10900,Nimbus Hand Wash,Home,Pune,Farhan Qureshi,E-commerce,4,128.94,515.76
+2026-12-02,SO-10901,Amber Electrolyte Tabs,Wellness,Mumbai,Meera Iyer,General trade,4,273.44,1093.76
+2026-12-02,SO-10902,Cedar Shampoo 250ml,Haircare,Pune,Rohit Deshmukh,Direct,2,178.36,356.72
+2026-12-02,SO-10903,Palash Day Cream,Skincare,Mumbai,Meera Iyer,General trade,5,375.59,1877.95
+2026-12-02,SO-10904,Nimbus Hand Wash,Home,Jaipur,Vikram Rao,Direct,5,121.33,606.65
+2026-12-03,SO-10905,Palash Face Wash,Skincare,Jaipur,Kavya Sharma,E-commerce,9,227.07,2043.63
+2026-12-03,SO-10906,Amber Electrolyte Tabs,Wellness,Hyderabad,Nisha Reddy,E-commerce,3,301.53,904.59
+2026-12-03,SO-10907,Amber Electrolyte Tabs,Wellness,Bengaluru,Arjun Nair,General trade,1,297.05,297.05
+2026-12-03,SO-10908,Palash Face Wash,Skincare,Pune,Asha Kulkarni,Modern trade,6,237.0,1422.0
+2026-12-03,SO-10909,Nimbus Surface Spray,Home,Hyderabad,Nisha Reddy,E-commerce,2,140.39,280.78
+2026-12-03,SO-10910,Amber Vitamin C Gummies,Wellness,Bengaluru,Arjun Nair,Direct,3,446.81,1340.43
+2026-12-03,SO-10911,Palash Face Wash,Skincare,Hyderabad,Meera Iyer,E-commerce,2,217.84,435.68
+2026-12-03,SO-10912,Nimbus Surface Spray,Home,Bengaluru,Arjun Nair,E-commerce,7,150.48,1053.36
+2026-12-03,SO-10913,Cedar Shampoo 250ml,Haircare,Jaipur,Arjun Nair,Direct,1,172.58,172.58
+2026-12-03,SO-10914,Amber Electrolyte Tabs,Wellness,Pune,Asha Kulkarni,General trade,2,282.94,565.88
+2026-12-03,SO-10915,Nimbus Hand Wash,Home,Bengaluru,Vikram Rao,Direct,8,119.36,954.88
+2026-12-03,SO-10916,Cedar Conditioner 250ml,Haircare,Bengaluru,Arjun Nair,General trade,5,197.81,989.05
+2026-12-03,SO-10917,Nimbus Surface Spray,Home,Jaipur,Kavya Sharma,General trade,3,141.06,423.18
+2026-12-03,SO-10918,Amber Electrolyte Tabs,Wellness,Mumbai,Farhan Qureshi,Direct,1,296.91,296.91
+2026-12-03,SO-10919,Amber Vitamin C Gummies,Wellness,Bengaluru,Vikram Rao,E-commerce,1,422.62,422.62
+2026-12-03,SO-10920,Nimbus Surface Spray,Home,Pune,Asha Kulkarni,General trade,4,151.08,604.32
+2026-12-03,SO-10921,Palash Day Cream,Skincare,Hyderabad,Nisha Reddy,General trade,3,367.11,1101.33
+2026-12-03,SO-10922,Nimbus Surface Spray,Home,Bengaluru,Vikram Rao,E-commerce,5,157.98,789.9
+2026-12-04,SO-10923,Palash Day Cream,Skincare,Hyderabad,Nisha Reddy,E-commerce,9,401.13,3610.17
+2026-12-04,SO-10924,Cedar Conditioner 250ml,Haircare,Pune,Asha Kulkarni,Direct,6,184.89,1109.34
+2026-12-04,SO-10925,Cedar Shampoo 250ml,Haircare,Jaipur,Kavya Sharma,General trade,2,190.18,380.36
+2026-12-04,SO-10926,Nimbus Hand Wash,Home,Bengaluru,Vikram Rao,E-commerce,8,118.66,949.28
+2026-12-04,SO-10927,Nimbus Hand Wash,Home,Bengaluru,Arjun Nair,General trade,12,118.54,1422.48
+2026-12-04,SO-10928,Cedar Conditioner 250ml,Haircare,Jaipur,Nisha Reddy,General trade,1,184.86,184.86
+2026-12-04,SO-10929,Nimbus Surface Spray,Home,Mumbai,Farhan Qureshi,Modern trade,1,158.93,158.93
+2026-12-04,SO-10930,Amber Vitamin C Gummies,Wellness,Hyderabad,Arjun Nair,General trade,1,450.71,450.71
+2026-12-04,SO-10931,Cedar Conditioner 250ml,Haircare,Jaipur,Kavya Sharma,Modern trade,3,198.39,595.17
+2026-12-04,SO-10932,Palash Face Wash,Skincare,Hyderabad,Vikram Rao,Direct,1,227.01,227.01
+2026-12-04,SO-10933,Cedar Conditioner 250ml,Haircare,Bengaluru,Arjun Nair,Modern trade,6,197.97,1187.82
+2026-12-04,SO-10934,Amber Vitamin C Gummies,Wellness,Mumbai,Vikram Rao,E-commerce,2,447.94,895.88
+2026-12-04,SO-10935,Amber Vitamin C Gummies,Wellness,Pune,Rohit Deshmukh,E-commerce,1,449.26,449.26
+2026-12-04,SO-10936,Nimbus Hand Wash,Home,Mumbai,Farhan Qureshi,E-commerce,2,113.93,227.86
+2026-12-04,SO-10937,Cedar Shampoo 250ml,Haircare,Mumbai,Farhan Qureshi,E-commerce,8,179.5,1436.0
+2026-12-04,SO-10938,Cedar Conditioner 250ml,Haircare,Bengaluru,Vikram Rao,General trade,3,198.09,594.27
+2026-12-04,SO-10939,Amber Electrolyte Tabs,Wellness,Hyderabad,Rohit Deshmukh,General trade,6,301.84,1811.04
+2026-12-04,SO-10940,Amber Vitamin C Gummies,Wellness,Hyderabad,Nisha Reddy,Modern trade,1,410.85,410.85
+2026-12-04,SO-10941,Amber Vitamin C Gummies,Wellness,Pune,Asha Kulkarni,Modern trade,7,394.98,2764.86
+2026-12-04,SO-10942,Nimbus Hand Wash,Home,Bengaluru,Arjun Nair,General trade,4,113.46,453.84
+2026-12-04,SO-10943,Amber Vitamin C Gummies,Wellness,Pune,Meera Iyer,General trade,1,409.64,409.64
+2026-12-04,SO-10944,Nimbus Hand Wash,Home,Bengaluru,Arjun Nair,Modern trade,1,114.05,114.05
+2026-12-04,SO-10945,Palash Day Cream,Skincare,Bengaluru,Vikram Rao,General trade,2,398.21,796.42
+2026-12-04,SO-10946,Cedar Conditioner 250ml,Haircare,Pune,Asha Kulkarni,Direct,3,181.28,543.84
+2026-12-04,SO-10947,Palash Face Wash,Skincare,Bengaluru,Arjun Nair,Modern trade,1,218.01,218.01
+2026-12-04,SO-10948,Palash Face Wash,Skincare,Pune,Rohit Deshmukh,E-commerce,2,246.53,493.06
+2026-12-04,SO-10949,Nimbus Hand Wash,Home,Bengaluru,Vikram Rao,Modern trade,2,119.47,238.94

@@ -1,0 +1,112 @@
+{
+  "disclaimer": "Example data only. Fictional sample for Palash Consumer Goods. Not a live client account.",
+  "company": "Palash Consumer Goods (example)",
+  "period": {
+    "start": "2026-10-19",
+    "end": "2026-12-04"
+  },
+  "kpis": {
+    "revenue": 751917.24,
+    "orders": 949,
+    "units": 3287,
+    "aov": 792.3258587987355
+  },
+  "by_week": {
+    "2026-10-19": 94140.62999999999,
+    "2026-10-26": 96038.00000000003,
+    "2026-11-02": 122795.57999999993,
+    "2026-11-09": 129095.49000000002,
+    "2026-11-16": 112071.80000000003,
+    "2026-11-23": 116296.44999999997,
+    "2026-11-30": 81479.29
+  },
+  "by_category": {
+    "Wellness": 253930.9199999999,
+    "Haircare": 127953.02000000002,
+    "Home": 165193.70999999993,
+    "Skincare": 204839.59000000008
+  },
+  "by_location": {
+    "Bengaluru": 180230.57000000004,
+    "Mumbai": 159992.18999999997,
+    "Pune": 183440.25999999998,
+    "Jaipur": 103434.52999999997,
+    "Hyderabad": 124819.68999999997
+  },
+  "by_person": {
+    "Vikram Rao": 89398.14000000001,
+    "Meera Iyer": 80115.46999999999,
+    "Asha Kulkarni": 105065.04,
+    "Arjun Nair": 92691.71999999999,
+    "Farhan Qureshi": 84047.63999999998,
+    "Kavya Sharma": 95258.45999999998,
+    "Nisha Reddy": 113228.46999999999,
+    "Rohit Deshmukh": 92112.29999999999
+  },
+  "by_channel": {
+    "General trade": 236046.6199999999,
+    "Modern trade": 210106.02000000002,
+    "E-commerce": 220918.32,
+    "Direct": 84846.27999999997
+  },
+  "by_day": {
+    "2026-10-19": 17524.86,
+    "2026-10-20": 11993.16,
+    "2026-10-21": 14015.750000000002,
+    "2026-10-22": 15756.750000000005,
+    "2026-10-23": 18863.91,
+    "2026-10-24": 15986.2,
+    "2026-10-26": 13685.66,
+    "2026-10-27": 16033.919999999998,
+    "2026-10-28": 13832.27,
+    "2026-10-29": 19696.569999999992,
+    "2026-10-30": 18366.489999999998,
+    "2026-10-31": 14423.089999999998,
+    "2026-11-02": 17723.84,
+    "2026-11-03": 9662.390000000001,
+    "2026-11-04": 20385.66,
+    "2026-11-05": 30809.879999999997,
+    "2026-11-06": 27300.81,
+    "2026-11-07": 16913.0,
+    "2026-11-09": 16917.029999999995,
+    "2026-11-10": 26383.74000000001,
+    "2026-11-11": 16291.79,
+    "2026-11-12": 26480.309999999994,
+    "2026-11-13": 26476.03,
+    "2026-11-14": 16546.59,
+    "2026-11-16": 17023.630000000005,
+    "2026-11-17": 18579.21,
+    "2026-11-18": 16149.089999999998,
+    "2026-11-19": 21391.929999999997,
+    "2026-11-20": 19558.36,
+    "2026-11-21": 19369.580000000005,
+    "2026-11-23": 13796.449999999999,
+    "2026-11-24": 19362.62,
+    "2026-11-25": 14372.34,
+    "2026-11-26": 29341.900000000005,
+    "2026-11-27": 16090.539999999999,
+    "2026-11-28": 23332.600000000002,
+    "2026-11-30": 18333.040000000005,
+    "2026-12-01": 13819.9,
+    "2026-12-02": 13094.230000000001,
+    "2026-12-03": 14098.169999999998,
+    "2026-12-04": 22133.949999999993
+  },
+  "by_product": {
+    "Amber Electrolyte Tabs": 101205.29000000002,
+    "Cedar Conditioner 250ml": 76122.56999999999,
+    "Nimbus Surface Spray": 83704.40999999997,
+    "Cedar Shampoo 250ml": 51830.45000000002,
+    "Palash Day Cream": 112914.35,
+    "Nimbus Hand Wash": 81489.29999999996,
+    "Amber Vitamin C Gummies": 152725.62999999995,
+    "Palash Face Wash": 91925.23999999999
+  },
+  "insights": [
+    "Sample period 2026-10-19 to 2026-12-04 (fictional data). Palash Consumer Goods booked \u20b97,51,917 in revenue from 949 orders and 3,287 units, at an average order value of \u20b9792.",
+    "The strongest week started 2026-11-09 (\u20b91,29,095). That week covers the mid-November festival lift in the sample. Among complete weeks, the softest started 2026-10-19 (\u20b994,141). The week of 30 Nov is only a partial week in this file (period ends 4 Dec). After 16 Nov, average weekly revenue was \u20b91,03,283, below the festival week, so the spike does not look like a new run-rate on this sample.",
+    "Wellness led category mix (\u20b92,53,931, 34% of revenue). Haircare lagged (\u20b91,27,953). Amber Vitamin C Gummies was the top product line.",
+    "Pune was the largest location (\u20b91,83,440); Jaipur was the smallest (\u20b91,03,435). Nisha Reddy led the individual table. General trade was the largest channel (\u20b92,36,047, 31%).",
+    "What to watch next on a live file: whether week-end revenue holds above the pre-festival average, whether the lagging category and location close the gap, and whether average order value moves with mix (e-commerce vs general trade) rather than discounting. Replace this commentary when you load real exports \u2014 the numbers above describe the sample only."
+  ]
+}
